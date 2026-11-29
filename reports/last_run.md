@@ -1,4 +1,4 @@
-# Last run (2026-11-28 07:35 UTC)
+# Last run (2026-11-29 07:35 UTC)
 
 ## Setup check
 - secret `OPENROUTER_API_KEY`: OK
@@ -15,33 +15,40 @@
     "errors": [
   )
 
-## Own channel: 19 past Shorts checked, best so far 24 views
+## Own channel: 22 past Shorts checked, best so far 74 views
 
 ## Market research: OK, 20 trending Shorts analysed (see reports/research.md)
 
-## Short 1 (slot 09:00 ET = 2026-11-28T14:00:00Z)
-- topic: The '0% APR' dealer offer isn't free: you often give up a cash rebate to get it. On a hypothetical $32,000 car, 0% for 60 months vs. taking a $4,500 rebate and a 5.5% credit-union loan on the remaining $27,500. Show both monthly payments and total costs side by side, and show that the rebate route costs less overall even though it carries interest. Fix today: before you shop, ask the dealer for both offers in writing, run both totals yourself, and get a rate quote from your own bank or credit union so you can compare the real numbers. (business)
-- inspired by trend: Pattern from 'The Statistic' ($39,886 a month, and he pays $25), where a headline number is reframed by what you actually pay, combined with the 'Sell Cheap or Sell Smart?' pricing theme. It is a 'sticker vs. real price' comparison built on one provable number.
-- title: 0% APR Can Cost More Than 5.5% 🚗😳 #shorts #ytshorts #viral (title score 100, hook score 56)
-- format: top3, look #5, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 51.1s, built in 198s
-- fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/fU-lbLVBcbE (privacy now: private, goes live 2026-11-28T14:00:00Z UTC)
+## Short 1 (slot 09:00 ET = 2026-11-29T14:00:00Z)
+- topic: The 30% rent rule: what salary does your rent actually need? A hypothetical $1,800 rent needs about $72,000 a year in gross pay under the common 30% guideline. A worker earning $60,000 is at 36%. Closing the $300 gap and investing it is shown over 10 years. (money)
+- inspired by trend: The 'how much salary do you really need?' pattern (Fortuner / WagonR salary Shorts, 150x and 27x their channels), plus the 'Why You're Broke Explained' paycheck-math pattern. Here it is applied to rent, not a car loan.
+- title: The 30% Rent Rule, Explained 🏠😳 #shorts #ytshorts #viral (title score 100, hook score 51)
+- format: versus, look #10, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 51.2s, built in 326s
+- fact check: (revisions 2) passed
+- uploaded: https://youtube.com/shorts/bQR-q0LLkWY (privacy now: private, goes live 2026-11-29T14:00:00Z UTC)
 
-## Short 2 (slot 14:00 ET = 2026-11-28T19:00:00Z)
-- topic: The $12-a-month bank fee: a hypothetical checking account charges $12 a month just to hold your money. That is $144 a year, and on a $1,500 average balance it works out to a negative 9.6% yearly rate. The Short shows what that $12 a month becomes over 10 and 30 years if you stop paying it and invest it at a hypothetical 7% return. Fix today: open your last bank statement, look for 'monthly maintenance fee', ask the bank how to waive it (direct deposit or minimum balance), or move to a no-fee account. (money)
-- inspired by trend: The Statistic hook pattern ('$39,886 a month, and he pays $25'): lead with one jarring monthly dollar figure, then show the real cost. Also the insurance and fees theme of paying for something you barely notice.
-- title: Stop Paying This $12 Bank Fee 🏦😱 #shorts #ytshorts #viral (title score 100, hook score 53)
-- format: quiz, look #1, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 51.2s, built in 595s
-- fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/d5YN4gvXhfM (privacy now: private, goes live 2026-11-28T19:00:00Z UTC)
+## Short 2 (slot 14:00 ET = 2026-11-29T19:00:00Z)
+- topic: What salary does a $45,000 car actually need? The 20/4/10 guideline vs. the 6-year loan most dealers quote, shown for a worker earning $60,000. (business)
+- inspired by trend: The 'how much salary do you really need for this car' pattern (the Fortuner salary and WagonR salary Shorts at 150x and 27x their channels), combined with the 'Why You're Broke Explained' pattern of one blunt number against your pay. Our own best performer was also a blunt personal-finance number, the $12 fee.
+- title: The $45,000 Car Payment Trap 🚗😳 #shorts #ytshorts #viral (title score 100, hook score 57)
+- format: story, look #13, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 47.9s, built in 229s
+- fact check: (revisions 2) passed
+- uploaded: https://youtube.com/shorts/-wJkaKlghM4 (privacy now: private, goes live 2026-11-29T19:00:00Z UTC)
 
-## Short 3 (slot 18:00 ET = 2026-11-28T23:00:00Z)
-- topic: The '$20 a week' TV: how rent-to-own stores turn an $800 price tag into $1,560 (business)
-- inspired by trend: The Statistic pattern ('$39,886 a month, and he pays $25'): a small recurring number up front, with the shocking total revealed after. It also uses the 'business model exposed' angle of the top performers, showing how the seller really makes money.
-- title: The $20 a Week TV That Costs $1,560 📺💸 #shorts #ytshorts #viral (title score 100, hook score 67)
-- format: receipt, look #8, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 50.0s, built in 296s
-- fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/EX8wZjjOWcE (privacy now: private, goes live 2026-11-28T23:00:00Z UTC)
+## Short 3 (slot 18:00 ET = 2026-11-29T23:00:00Z)
+- FAILED: could not produce a verified script: repeat blocked: hook opens with the same words as an earlier video ("be honest: do")
+```
+Traceback (most recent call last):
+  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 214, in main
+    out = make_short(True, publish_at=t, res=res, avoid=made, lessons=lessons); lines += out; done += 1
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 136, in make_short
+    script = script_gen.generate(hist, trends=research.summary_for_prompt(res) if res else None,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/script_gen.py", line 399, in generate
+    raise RuntimeError(f"could not produce a verified script: {last_err}")
+RuntimeError: could not produce a verified script: repeat blocked: hook opens with the same words as an earlier video ("be honest: do")
+
+```
