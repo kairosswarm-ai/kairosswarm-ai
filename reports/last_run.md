@@ -1,4 +1,4 @@
-# Last run (2026-11-30 07:53 UTC)
+# Last run (2026-12-01 08:42 UTC)
 
 ## Setup check
 - secret `OPENROUTER_API_KEY`: OK
@@ -15,33 +15,33 @@
     "errors": [
   )
 
-## Own channel: 24 past Shorts checked, best so far 74 views
+## Own channel: 27 past Shorts checked, best so far 74 views
 
-## Market research: OK, 20 trending Shorts analysed (see reports/research.md)
+## Market research: OK, 16 trending Shorts analysed (see reports/research.md)
 
-## Short 1 (slot 09:00 ET = 2026-11-30T14:00:00Z)
-- topic: The one-percentage-point mortgage quote: on a hypothetical $400,000, 30-year home loan, the difference between a 6.5% and a 7.5% rate quote is a few hundred dollars every month and nearly $100,000 over the life of the loan. Fix: collect at least 3 written Loan Estimates before you pick a lender. (money)
-- inspired by trend: The 'Why You're Broke Explained in 20 Seconds' and 'What If You NEVER Pay Your Credit Card?' patterns: a fast, blunt 'here's where the money really goes' reveal, plus a question hook. It also borrows the format of our own best Short, the $12 bank fee: a tiny-looking number that is secretly a big cost, with a quiz hook.
-- title: One Point Higher: $97,000 Over 30 Years 🏠💸 #shorts #ytshorts #viral (title score 100, hook score 57)
-- format: quiz, look #14, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 43.7s, built in 216s
+## Short 1 (slot 09:00 ET = 2026-12-01T14:00:00Z)
+- topic: The 'cheaper than it looks' 401(k) contribution: for a single filer in the 22% federal bracket (hypothetical $75,000 salary, 2024), putting $200 a month into a traditional 401(k) lowers take-home pay by only about $156 a month, because the contribution is taken out of taxable income. The Short shows the $156 vs. $200 gap and what the full $200 a month could grow into over 10 and 30 years at a hypothetical 7% return. The fix: open your payroll or 401(k) portal today, see how your take-home changes when you raise your contribution by 1%, and set the increase. (money)
+- inspired by trend: Rides the strong 'taxes' and 'why you're broke' themes (the 729x 'Why You're Broke' Short and 'Futurama explained compound interest'), plus our own best formats, a small hidden number that turns into big dollars (the $12 bank fee and the 1% 401(k) fee).
+- title: Your $200 401(k) Costs Only $156 💰😮 #shorts #ytshorts #viral (title score 100, hook score 60)
+- format: story, look #12, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 53.4s, built in 206s
+- fact check: (revisions 1) passed
+- uploaded: https://youtube.com/shorts/tG_-dIlxd7Y (privacy now: private, goes live 2026-12-01T14:00:00Z UTC)
+
+## Short 2 (slot 14:00 ET = 2026-12-01T19:00:00Z)
+- topic: Your extra $200 a month has a best home. Same $200, two debts: a hypothetical $4,000 card at 24% APR vs. a $15,000 car loan at 6% APR. Show how much interest the same $200 erases on each, and why the highest-APR debt is where it does the most work (the 'debt avalanche'). (money)
+- inspired by trend: Rides the 'Why You're Broke Explained in 20 Seconds (Taxes & Debt)' pattern: a fast, explainer-style debt hook with one clear comparison. Also leans on the compound-interest explainer theme, but from the debt side.
+- title: Your Extra $200 Erases $3,430 Here 💸😳 #shorts #ytshorts #viral (title score 100, hook score 55)
+- format: versus, look #10, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 46.2s, built in 311s
+- fact check: (revisions 1) passed
+- uploaded: https://youtube.com/shorts/_5Fcd1t8uxE (privacy now: private, goes live 2026-12-01T19:00:00Z UTC)
+
+## Short 3 (slot 18:00 ET = 2026-12-01T23:00:00Z)
+- topic: The $500 ATM cash advance on your credit card. A hypothetical $500 cash advance costs a 5% fee ($25) up front and starts charging a hypothetical 29.99% APR on day one, with no grace period. A $500 purchase on the same card, paid in full by the due date, costs $0 in interest. The Short shows the fee, the first month's interest, and how long $100 a month takes to clear the $525 balance, then the fix. (money)
+- inspired by trend: 'Gold Loan Shocking Reality' and 'Why You're Broke Explained in 20 Seconds' (a short, punchy 'hidden reality of debt' reveal). It is applied to a new situation: the card's cash advance feature, which has not been covered.
+- title: 3 Costs Hiding in a $500 Cash Advance 💸😳 #shorts #ytshorts #viral (title score 100, hook score 60)
+- format: top3, look #4, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 51.0s, built in 233s
 - fact check: (revisions 2) passed
-- uploaded: https://youtube.com/shorts/XDscRWkDXqw (privacy now: private, goes live 2026-11-30T14:00:00Z UTC)
-
-## Short 2 (slot 14:00 ET = 2026-11-30T19:00:00Z)
-- topic: The $20 burger that costs $30.44 on a delivery app: the markup, delivery fee and service fee stacked on top of the menu price, and what that gap becomes if you order twice a week (business)
-- inspired by trend: Rides the 'Why You're Broke Explained in 20 Seconds (Corporate America)' pattern (582x): a fast explainer of how a company's pricing quietly takes your money. Also uses the 'Question' hook ('What if you NEVER pay...'). Opens with a provable price jump, with no personal story.
-- title: A Hypothetical $20 Burger Becomes $30.44 🍔💸 #shorts #ytshorts #viral (title score 100, hook score 60)
-- format: top3, look #8, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 48.5s, built in 345s
-- fact check: (revisions 2) passed
-- uploaded: https://youtube.com/shorts/fkNMO0ul3Co (privacy now: private, goes live 2026-11-30T19:00:00Z UTC)
-
-## Short 3 (slot 18:00 ET = 2026-11-30T23:00:00Z)
-- topic: The $300 payday loan: a $15-per-$100 fee for two weeks sounds small, but it is a nearly 400% APR. If you can't repay and roll it over, the fees can add up to nearly as much as the loan itself. (money)
-- inspired by trend: Question hook pattern ('What If You NEVER Pay Your Credit Card?', 9.4x) and the 'Why You're Broke Explained' debt/fees theme: a 'what happens if you don't pay it back on time?' hook with a clean, provable number. Our best video also reframed a fee as an interest rate.
-- title: The $45 Fee That Is Really 391% APR 💸😳 #shorts #ytshorts #viral (title score 100, hook score 52)
-- format: receipt, look #8, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 41.8s, built in 287s
-- fact check: (revisions 2) passed
-- uploaded: https://youtube.com/shorts/NgnmMyf-sDQ (privacy now: private, goes live 2026-11-30T23:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/MuZk1dRXt3E (privacy now: private, goes live 2026-12-01T23:00:00Z UTC)

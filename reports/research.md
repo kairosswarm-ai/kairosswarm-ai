@@ -1,23 +1,23 @@
-# Market research (2026-11-30 07:39 UTC)
+# Market research (2026-12-01 08:30 UTC)
 
-Searched: credit card, saving money, student loans, insurance, how companies make money
+Searched: compound interest, taxes, student loans, mortgage, credit card debt
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 582.3 | 582,259 | The Clock | [Why You’re Broke Explained in 20 Seconds (Corporate America, Taxes & Debt)](https://youtube.com/shorts/uCiq-rDGo9Q) |
-| 58.6 | 101,949 | Unclassified | [Gotta save money somehow 💀 #shorts #memes #gta7 #gta6 #gta5 #gta4](https://youtube.com/shorts/KzPK747Hcuc) |
-| 35.8 | 35,751 | Unclassified | [elon fired on honeymoon #Shorts #MoneyInsights](https://youtube.com/shorts/tP5MGDoY9QA) |
-| 29.9 | 29,857 | The Statistic | [How She Saves Money pt.2% #shorts  #funny](https://youtube.com/shorts/zbY0oAsxkhM) |
-| 22.6 | 26,045 | Unclassified | [Bro really needed life insurance after that 😂😭 #FunnyMeme #Shorts](https://youtube.com/shorts/4ErshcvfA7o) |
-| 18.0 | 27,152 | Unclassified | [Billionaires' Credit Card 🗿](https://youtube.com/shorts/HBPyrTRUsgY) |
-| 16.4 | 79,025 | The List | [10 Minutes, Unlimited Shopping! Abhishek’s Credit Card Challenge🤗😅#shorts](https://youtube.com/shorts/aH4mog-7Xk8) |
-| 12.6 | 42,049 | The List | [3 Crazy Money Saving Painting Tips 😱/ Recreating @PaintellectualPriyA #shorts](https://youtube.com/shorts/nlpjW2HMyI4) |
-| 11.3 | 257,128 | Unclassified | [DIY Payment Ring Made from a Credit Card! 😱✨ #Shorts](https://youtube.com/shorts/jDrYzD-JRk4) |
-| 9.4 | 33,055 | The Question | [What If You NEVER Pay Your Credit Card?](https://youtube.com/shorts/y2rONlvml2o) |
-| 7.6 | 37,840 | Unclassified | [Beetlejuice's Dinner Song Was Picked to Save Money](https://youtube.com/shorts/BpZiKsWnc6A) |
-| 6.9 | 41,136 | The Question | [How to become a animatronic in Animal Company #animalcompany #animalcompanyvr #shorts #fyp #vr](https://youtube.com/shorts/hGreKpRv4lE) |
-| 5.1 | 40,155 | The Question | [What If Car Guys Had to Drive for an Insurance Discount? 💀 #cars #animation #corvette  #bmw  #shorts](https://youtube.com/shorts/8CRYLDfQjHM) |
-| 5.1 | 22,516 | Unclassified | [The Car Insurance Scam That a Dashcam Exposed](https://youtube.com/shorts/c_pp7obSnMg) |
-| 4.6 | 23,729 | The List | [3 Exclusive Cards Can Make You Rich 🤑](https://youtube.com/shorts/N__w_LS7MOo) |
+| 729.7 | 729,703 | The Clock | [Why You’re Broke Explained in 20 Seconds (Corporate America, Taxes & Debt)](https://youtube.com/shorts/uCiq-rDGo9Q) |
+| 41.8 | 41,839 | Unclassified | [Mom Asked for One Bite… Dad Collected Tax 😂👶 #shorts](https://youtube.com/shorts/HtFGsf2kiIY) |
+| 41.7 | 41,696 | Unclassified | [TAX THE RICH? DEMOCRATS' NEW PUSH MEETS TRUMP'S VETO / Metravuno](https://youtube.com/shorts/SJsjps2Ky30) |
+| 35.9 | 57,104 | Unclassified | [DEATH, TAXES & THE COWBOYS LOSING! 😂 #nfl #sports #shorts #viral #youtubeshorts #fyp #trending #now](https://youtube.com/shorts/xLu3qVQBpkY) |
+| 31.8 | 31,817 | Unclassified | [The Man Who Lived Between Two Countries… Tax Free](https://youtube.com/shorts/IW0GTeuyiuo) |
+| 29.8 | 29,773 | Unclassified | [Futurama Explained Compound Interest Better Than Any Professor](https://youtube.com/shorts/nwsG5_nbHoA) |
+| 12.3 | 72,043 | Unclassified | [The $44K Student Loan Forgiveness Debate 💀💸](https://youtube.com/shorts/NBt6beNQB5Y) |
+| 8.7 | 2,053,177 | Unclassified | [There's No Escaping the Fanum Tax 😭💀 #kaicenat #shorts](https://youtube.com/shorts/10dmw4XMswg) |
+| 4.1 | 112,770 | Unclassified | [POV: THE GUY WHO INVESTED TAXES 😂 #stickman #shorts #animation](https://youtube.com/shorts/7ATHZChgDQc) |
+| 4.0 | 135,481 | Unclassified | [Gold Loan Shocking Reality🤯🔥 #shorts](https://youtube.com/shorts/WXPdQKHv4t4) |
+| 3.7 | 30,321 | Unclassified | [I Stopped Paying My Wife’s Car Loan and Discovered #shorts](https://youtube.com/shorts/VudXV0s7wF0) |
+| 3.1 | 35,463 | The Statistic | [Robert Pattinson Has a $3 MILLION Mortgage… And Pays $13,500 Every Month](https://youtube.com/shorts/r0Ext5RrOlo) |
+| 3.1 | 31,342 | The Question | [Why Rich People Keep Their Mortgage Debt #funny #comedy #jokes #fyp #shorts #memes #reels #trending](https://youtube.com/shorts/NGIvCuTLLrU) |
+| 1.1 | 112,751 | Unclassified | [Mortgage Par Ghar Lena ? / Javed Ahmad Ghamidi](https://youtube.com/shorts/LPj9VGQxTBk) |
+| 0.6 | 20,329 | Unclassified | [Bank Loan Secret Hack🤯🔥 #shorts](https://youtube.com/shorts/t-yI3_nAo_Q) |
 
-Top hashtags: #shorts #creditcard #youtubeshorts #funny #viralshorts #funnyshorts #finance #fyp #lifehacks #trending #money #animation #viral #luxury #amazingfacts
+Top hashtags: #shorts #taxes #fyp #wealthbuilding #personalfinance #financialliteracy #animation #trending #comedyshorts #humor #funny #memes #stockmarket #nifty #banknifty
