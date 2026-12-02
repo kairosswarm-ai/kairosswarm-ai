@@ -1,4 +1,4 @@
-# Last run (2026-12-01 08:42 UTC)
+# Last run (2026-12-02 08:47 UTC)
 
 ## Setup check
 - secret `OPENROUTER_API_KEY`: OK
@@ -15,33 +15,33 @@
     "errors": [
   )
 
-## Own channel: 27 past Shorts checked, best so far 74 views
+## Own channel: 30 past Shorts checked, best so far 73 views
 
-## Market research: OK, 16 trending Shorts analysed (see reports/research.md)
+## Market research: OK, 20 trending Shorts analysed (see reports/research.md)
 
-## Short 1 (slot 09:00 ET = 2026-12-01T14:00:00Z)
-- topic: The 'cheaper than it looks' 401(k) contribution: for a single filer in the 22% federal bracket (hypothetical $75,000 salary, 2024), putting $200 a month into a traditional 401(k) lowers take-home pay by only about $156 a month, because the contribution is taken out of taxable income. The Short shows the $156 vs. $200 gap and what the full $200 a month could grow into over 10 and 30 years at a hypothetical 7% return. The fix: open your payroll or 401(k) portal today, see how your take-home changes when you raise your contribution by 1%, and set the increase. (money)
-- inspired by trend: Rides the strong 'taxes' and 'why you're broke' themes (the 729x 'Why You're Broke' Short and 'Futurama explained compound interest'), plus our own best formats, a small hidden number that turns into big dollars (the $12 bank fee and the 1% 401(k) fee).
-- title: Your $200 401(k) Costs Only $156 💰😮 #shorts #ytshorts #viral (title score 100, hook score 60)
-- format: story, look #12, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 53.4s, built in 206s
+## Short 1 (slot 09:00 ET = 2026-12-02T14:00:00Z)
+- topic: Same desk, same $60,000 salary, 15 years later: the $14 workday lunch vs. the $4 packed lunch. The $10-a-day gap is $2,500 a year (hypothetical: 250 workdays). Invested at a hypothetical 7% return, it grows into a very different bank balance, shown as a side-by-side Comparison of two coworkers. Fix today: open your card or bank app, add up last month's lunch and takeout charges, and set an automatic transfer of the gap (about $208 a month) to savings or a retirement account on payday. (money)
+- inspired by trend: The 'Comparison' / 'Same Age. Same Street. 15 Years Later' pattern: two identical people, one small daily habit, and a shocking gap years later. Kept hypothetical and fully calculator-proven, with a quiz-style hook ('Which coworker ends up ahead, and by how much?') because our quiz and versus formats have performed best on our channel.
+- title: The $14 Lunch vs the $4 Lunch 🥪😳 #shorts #ytshorts #viral (title score 100, hook score 57)
+- format: story, look #5, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 49.1s, built in 506s
 - fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/tG_-dIlxd7Y (privacy now: private, goes live 2026-12-01T14:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/OZvpOxD8sLc (privacy now: private, goes live 2026-12-02T14:00:00Z UTC)
 
-## Short 2 (slot 14:00 ET = 2026-12-01T19:00:00Z)
-- topic: Your extra $200 a month has a best home. Same $200, two debts: a hypothetical $4,000 card at 24% APR vs. a $15,000 car loan at 6% APR. Show how much interest the same $200 erases on each, and why the highest-APR debt is where it does the most work (the 'debt avalanche'). (money)
-- inspired by trend: Rides the 'Why You're Broke Explained in 20 Seconds (Taxes & Debt)' pattern: a fast, explainer-style debt hook with one clear comparison. Also leans on the compound-interest explainer theme, but from the debt side.
-- title: Your Extra $200 Erases $3,430 Here 💸😳 #shorts #ytshorts #viral (title score 100, hook score 55)
-- format: versus, look #10, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 46.2s, built in 311s
+## Short 2 (slot 14:00 ET = 2026-12-02T19:00:00Z)
+- topic: The holiday-gift hangover: a hypothetical $1,500 of holiday spending put on a 24% APR credit card and paid off at $75 a month. The Short shows how many months you keep paying (possibly into next year's holidays) and how much interest the gifts really cost. It compares this with a 'holiday fund' that saves about $125 a month for 12 months and pays $0 interest. Fix today: add up what you plan to spend on gifts, travel and food this season, divide by the months left, and set an automatic transfer to a separate savings bucket on payday. If you already have holiday card debt, raise the payment above the minimum. (money)
+- inspired by trend: The Comparison pattern (top research item: 'Rich vs Poor' and 'Same Age. Same Street. 15 Years Later') plus the 'holiday budget shopping goes wrong' theme: two shoppers with the same $1,500 gift list, one who swipes now and pays later, one who saves ahead.
+- title: Your $1,500 Gifts Cost $1,935 🎁😳 #shorts #ytshorts #viral (title score 100, hook score 61)
+- format: quiz, look #14, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 52.1s, built in 339s
 - fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/_5Fcd1t8uxE (privacy now: private, goes live 2026-12-01T19:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/r6U38lHhPhA (privacy now: private, goes live 2026-12-02T19:00:00Z UTC)
 
-## Short 3 (slot 18:00 ET = 2026-12-01T23:00:00Z)
-- topic: The $500 ATM cash advance on your credit card. A hypothetical $500 cash advance costs a 5% fee ($25) up front and starts charging a hypothetical 29.99% APR on day one, with no grace period. A $500 purchase on the same card, paid in full by the due date, costs $0 in interest. The Short shows the fee, the first month's interest, and how long $100 a month takes to clear the $525 balance, then the fix. (money)
-- inspired by trend: 'Gold Loan Shocking Reality' and 'Why You're Broke Explained in 20 Seconds' (a short, punchy 'hidden reality of debt' reveal). It is applied to a new situation: the card's cash advance feature, which has not been covered.
-- title: 3 Costs Hiding in a $500 Cash Advance 💸😳 #shorts #ytshorts #viral (title score 100, hook score 60)
-- format: top3, look #4, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 51.0s, built in 233s
-- fact check: (revisions 2) passed
-- uploaded: https://youtube.com/shorts/MuZk1dRXt3E (privacy now: private, goes live 2026-12-01T23:00:00Z UTC)
+## Short 3 (slot 18:00 ET = 2026-12-02T23:00:00Z)
+- topic: The razor-and-blades trick in your printer: a cheap printer, then ink priced like liquid gold. A hypothetical $80 cartridge printer vs a $250 refillable-tank printer, compared over 5 years at 100 pages a month. (business)
+- inspired by trend: The Comparison format (the 245.6x 'Rich vs Poor' Short and the 152.6x 'Same Age. Same Street. 15 Years Later…' Short), plus the business-model-reveal angle of 'how it really makes money', told as a two-printer side-by-side. It avoids the weak top3 format and uses a concrete object the viewer owns.
+- title: Your $80 Printer Could Cost $980 🖨️😳 #shorts #ytshorts #viral (title score 100, hook score 53)
+- format: receipt, look #8, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 51.3s, built in 328s
+- fact check: (revisions 1) passed
+- uploaded: https://youtube.com/shorts/DHSeguTUolQ (privacy now: private, goes live 2026-12-02T23:00:00Z UTC)
