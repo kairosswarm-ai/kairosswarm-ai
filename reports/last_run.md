@@ -1,4 +1,4 @@
-# Last run (2026-12-02 08:47 UTC)
+# Last run (2026-12-03 09:12 UTC)
 
 ## Setup check
 - secret `OPENROUTER_API_KEY`: OK
@@ -15,33 +15,40 @@
     "errors": [
   )
 
-## Own channel: 30 past Shorts checked, best so far 73 views
+## Own channel: 33 past Shorts checked, best so far 73 views
 
 ## Market research: OK, 20 trending Shorts analysed (see reports/research.md)
 
-## Short 1 (slot 09:00 ET = 2026-12-02T14:00:00Z)
-- topic: Same desk, same $60,000 salary, 15 years later: the $14 workday lunch vs. the $4 packed lunch. The $10-a-day gap is $2,500 a year (hypothetical: 250 workdays). Invested at a hypothetical 7% return, it grows into a very different bank balance, shown as a side-by-side Comparison of two coworkers. Fix today: open your card or bank app, add up last month's lunch and takeout charges, and set an automatic transfer of the gap (about $208 a month) to savings or a retirement account on payday. (money)
-- inspired by trend: The 'Comparison' / 'Same Age. Same Street. 15 Years Later' pattern: two identical people, one small daily habit, and a shocking gap years later. Kept hypothetical and fully calculator-proven, with a quiz-style hook ('Which coworker ends up ahead, and by how much?') because our quiz and versus formats have performed best on our channel.
-- title: The $14 Lunch vs the $4 Lunch 🥪😳 #shorts #ytshorts #viral (title score 100, hook score 57)
-- format: story, look #5, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 49.1s, built in 506s
-- fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/OZvpOxD8sLc (privacy now: private, goes live 2026-12-02T14:00:00Z UTC)
+## Short 1 (slot 09:00 ET = 2026-12-03T14:00:00Z)
+- FAILED: could not produce a verified script: structure: ['Scene 4 caption is too long; max 14 words.']
+```
+Traceback (most recent call last):
+  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 214, in main
+    out = make_short(True, publish_at=t, res=res, avoid=made, lessons=lessons); lines += out; done += 1
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 136, in make_short
+    script = script_gen.generate(hist, trends=research.summary_for_prompt(res) if res else None,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/script_gen.py", line 399, in generate
+    raise RuntimeError(f"could not produce a verified script: {last_err}")
+RuntimeError: could not produce a verified script: structure: ['Scene 4 caption is too long; max 14 words.']
 
-## Short 2 (slot 14:00 ET = 2026-12-02T19:00:00Z)
-- topic: The holiday-gift hangover: a hypothetical $1,500 of holiday spending put on a 24% APR credit card and paid off at $75 a month. The Short shows how many months you keep paying (possibly into next year's holidays) and how much interest the gifts really cost. It compares this with a 'holiday fund' that saves about $125 a month for 12 months and pays $0 interest. Fix today: add up what you plan to spend on gifts, travel and food this season, divide by the months left, and set an automatic transfer to a separate savings bucket on payday. If you already have holiday card debt, raise the payment above the minimum. (money)
-- inspired by trend: The Comparison pattern (top research item: 'Rich vs Poor' and 'Same Age. Same Street. 15 Years Later') plus the 'holiday budget shopping goes wrong' theme: two shoppers with the same $1,500 gift list, one who swipes now and pays later, one who saves ahead.
-- title: Your $1,500 Gifts Cost $1,935 🎁😳 #shorts #ytshorts #viral (title score 100, hook score 61)
-- format: quiz, look #14, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 52.1s, built in 339s
-- fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/r6U38lHhPhA (privacy now: private, goes live 2026-12-02T19:00:00Z UTC)
+```
 
-## Short 3 (slot 18:00 ET = 2026-12-02T23:00:00Z)
-- topic: The razor-and-blades trick in your printer: a cheap printer, then ink priced like liquid gold. A hypothetical $80 cartridge printer vs a $250 refillable-tank printer, compared over 5 years at 100 pages a month. (business)
-- inspired by trend: The Comparison format (the 245.6x 'Rich vs Poor' Short and the 152.6x 'Same Age. Same Street. 15 Years Later…' Short), plus the business-model-reveal angle of 'how it really makes money', told as a two-printer side-by-side. It avoids the weak top3 format and uses a concrete object the viewer owns.
-- title: Your $80 Printer Could Cost $980 🖨️😳 #shorts #ytshorts #viral (title score 100, hook score 53)
-- format: receipt, look #8, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 51.3s, built in 328s
+## Short 2 (slot 14:00 ET = 2026-12-03T19:00:00Z)
+- topic: The 300x retirement price tag: every $100 a month you spend is a $30,000 bill you must save for. Using the common 4% withdrawal rule of thumb, a hypothetical $3,500-a-month lifestyle needs about $1.05 million, and a $500-a-month habit (car payment, subscriptions, takeout) adds roughly $150,000 to that number. (money)
+- inspired by trend: The Question hook (e.g. 'Why the Rich Get Richer and the Poor Get Poorer', 'Why Rich People Keep Their Mortgage Debt') plus the rich-vs-poor money-mindset theme, made ours with a provable multiply-by-300 number. Also borrows the format of our best performer (a hidden-fee quiz where the viewer guesses the number).
+- title: Your Retirement Number Is Spending x 300 💸😳 #shorts #ytshorts #viral (title score 100, hook score 56)
+- format: top3, look #12, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 53.6s, built in 190s
 - fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/DHSeguTUolQ (privacy now: private, goes live 2026-12-02T23:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/mo44eBpwGjI (privacy now: private, goes live 2026-12-03T19:00:00Z UTC)
+
+## Short 3 (slot 18:00 ET = 2026-12-03T23:00:00Z)
+- topic: The checkout 'protection plan': a hypothetical $120 plan on a $600 gadget only pays off if more than 1 in 5 of those gadgets fails and gets fully replaced. Run the math, then put the $10 a month in your own repair fund instead. (business)
+- inspired by trend: Rich-vs-poor 'why the rich get richer' question pattern and the 'how businesses really make money' angle (the 'Theaters ela sampadestay' and GTA-budget business explainers). It is framed as a Question hook: 'Why does the cashier always ask this?' with a pricing-trick reveal and a clean break-even chart.
+- title: The $120 Add-On That Needs 20% to Fail 🧾😳 #shorts #ytshorts #viral (title score 100, hook score 68)
+- format: story, look #2, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 49.0s, built in 516s
+- fact check: (revisions 2) passed
+- uploaded: https://youtube.com/shorts/D4VrUoVkxfE (privacy now: private, goes live 2026-12-03T23:00:00Z UTC)
