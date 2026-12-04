@@ -1,4 +1,4 @@
-# Last run (2026-12-03 09:12 UTC)
+# Last run (2026-12-04 07:44 UTC)
 
 ## Setup check
 - secret `OPENROUTER_API_KEY`: OK
@@ -15,40 +15,33 @@
     "errors": [
   )
 
-## Own channel: 33 past Shorts checked, best so far 73 views
+## Own channel: 35 past Shorts checked, best so far 73 views
 
 ## Market research: OK, 20 trending Shorts analysed (see reports/research.md)
 
-## Short 1 (slot 09:00 ET = 2026-12-03T14:00:00Z)
-- FAILED: could not produce a verified script: structure: ['Scene 4 caption is too long; max 14 words.']
-```
-Traceback (most recent call last):
-  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 214, in main
-    out = make_short(True, publish_at=t, res=res, avoid=made, lessons=lessons); lines += out; done += 1
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 136, in make_short
-    script = script_gen.generate(hist, trends=research.summary_for_prompt(res) if res else None,
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/script_gen.py", line 399, in generate
-    raise RuntimeError(f"could not produce a verified script: {last_err}")
-RuntimeError: could not produce a verified script: structure: ['Scene 4 caption is too long; max 14 words.']
-
-```
-
-## Short 2 (slot 14:00 ET = 2026-12-03T19:00:00Z)
-- topic: The 300x retirement price tag: every $100 a month you spend is a $30,000 bill you must save for. Using the common 4% withdrawal rule of thumb, a hypothetical $3,500-a-month lifestyle needs about $1.05 million, and a $500-a-month habit (car payment, subscriptions, takeout) adds roughly $150,000 to that number. (money)
-- inspired by trend: The Question hook (e.g. 'Why the Rich Get Richer and the Poor Get Poorer', 'Why Rich People Keep Their Mortgage Debt') plus the rich-vs-poor money-mindset theme, made ours with a provable multiply-by-300 number. Also borrows the format of our best performer (a hidden-fee quiz where the viewer guesses the number).
-- title: Your Retirement Number Is Spending x 300 💸😳 #shorts #ytshorts #viral (title score 100, hook score 56)
-- format: top3, look #12, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 53.6s, built in 190s
+## Short 1 (slot 09:00 ET = 2026-12-04T14:00:00Z)
+- topic: The promo-price cliff: your $50-a-month internet deal quietly jumps to $85 after 12 months, and the company is betting you won't call (business)
+- inspired by trend: The Comparison format (the 277x 'Rich vs Poor' Short), shown as two side-by-side customers: one never checks the bill, one calls. It also borrows the 'power of silence / how to ask' negotiation theme (24x). Both are made ours with a fresh number and a bill the viewer is paying right now.
+- title: Your $50 Internet Deal Costs $420 More 📉😳 #shorts #ytshorts #viral (title score 100, hook score 62)
+- format: quiz, look #5, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 45.0s, built in 415s
 - fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/mo44eBpwGjI (privacy now: private, goes live 2026-12-03T19:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/VoXSRjpLW5s (privacy now: private, goes live 2026-12-04T14:00:00Z UTC)
 
-## Short 3 (slot 18:00 ET = 2026-12-03T23:00:00Z)
-- topic: The checkout 'protection plan': a hypothetical $120 plan on a $600 gadget only pays off if more than 1 in 5 of those gadgets fails and gets fully replaced. Run the math, then put the $10 a month in your own repair fund instead. (business)
-- inspired by trend: Rich-vs-poor 'why the rich get richer' question pattern and the 'how businesses really make money' angle (the 'Theaters ela sampadestay' and GTA-budget business explainers). It is framed as a Question hook: 'Why does the cashier always ask this?' with a pricing-trick reveal and a clean break-even chart.
-- title: The $120 Add-On That Needs 20% to Fail 🧾😳 #shorts #ytshorts #viral (title score 100, hook score 68)
-- format: story, look #2, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 49.0s, built in 516s
+## Short 2 (slot 14:00 ET = 2026-12-04T19:00:00Z)
+- topic: The raise you don't ask for keeps costing you: a $3,000 (5%) raise on a $60,000 salary, left unasked, never catches up, because every future raise is a percentage of a smaller base (money)
+- inspired by trend: Raise-negotiation theme ('The power of silence when you ask for a raise', 24x its channel) and 'The Comparison' format (277.7x), shown as two coworkers side by side
+- title: The $3,000 Raise You Never Asked For 💸😳 #shorts #ytshorts #viral (title score 100, hook score 60)
+- format: versus, look #11, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 46.5s, built in 360s
+- fact check: (revisions 1) passed
+- uploaded: https://youtube.com/shorts/2hvpPl6zWco (privacy now: private, goes live 2026-12-04T19:00:00Z UTC)
+
+## Short 3 (slot 18:00 ET = 2026-12-04T23:00:00Z)
+- topic: The premium-gas upsell: the third button on the pump costs a driver whose car only needs regular about $432 a year, and the Short shows what that money grows into if it is invested instead (business)
+- inspired by trend: The 'Comparison' / 'Rich vs Poor' side-by-side pattern (277.7x top performer), plus our own best-performing fee-as-hidden-cost quiz and versus formats. Same two-people, same-car, different-habit structure, applied to a new everyday purchase.
+- title: If Your Car Only Needs Regular: $432 a Year ⛽💸 #shorts #ytshorts #viral (title score 94, hook score 59)
+- format: receipt, look #0, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 51.7s, built in 347s
 - fact check: (revisions 2) passed
-- uploaded: https://youtube.com/shorts/D4VrUoVkxfE (privacy now: private, goes live 2026-12-03T23:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/d5WLrFYThgk (privacy now: private, goes live 2026-12-04T23:00:00Z UTC)
