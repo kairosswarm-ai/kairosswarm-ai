@@ -1,4 +1,4 @@
-# Last run (2026-12-04 07:44 UTC)
+# Last run (2026-12-05 07:34 UTC)
 
 ## Setup check
 - secret `OPENROUTER_API_KEY`: OK
@@ -15,33 +15,33 @@
     "errors": [
   )
 
-## Own channel: 35 past Shorts checked, best so far 73 views
+## Own channel: 37 past Shorts checked, best so far 73 views
 
-## Market research: OK, 20 trending Shorts analysed (see reports/research.md)
+## Market research: OK, 15 trending Shorts analysed (see reports/research.md)
 
-## Short 1 (slot 09:00 ET = 2026-12-04T14:00:00Z)
-- topic: The promo-price cliff: your $50-a-month internet deal quietly jumps to $85 after 12 months, and the company is betting you won't call (business)
-- inspired by trend: The Comparison format (the 277x 'Rich vs Poor' Short), shown as two side-by-side customers: one never checks the bill, one calls. It also borrows the 'power of silence / how to ask' negotiation theme (24x). Both are made ours with a fresh number and a bill the viewer is paying right now.
-- title: Your $50 Internet Deal Costs $420 More 📉😳 #shorts #ytshorts #viral (title score 100, hook score 62)
-- format: quiz, look #5, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 45.0s, built in 415s
+## Short 1 (slot 09:00 ET = 2026-12-05T14:00:00Z)
+- topic: The tax bill your Roth IRA never sends: $250 a month for 30 years at a hypothetical 7% return, shown as a side-by-side comparison of two savers. Both put in the same after-tax money. One uses a Roth IRA and one uses a regular taxable brokerage account. In the taxable account, the growth is hit with a hypothetical 15% capital-gains tax when sold. In the Roth, qualified withdrawals owe $0 on that growth. The Short shows the dollar gap, then the fix. (money)
+- inspired by trend: The Comparison pattern ('Rich vs Poor', 'JOB vs BUSINESS') is the top performer this week, so this is a two-person side-by-side where the only difference is the account type. It uses a fresh retirement-account situation (the Roth IRA) that is not covered above.
+- title: The $32,000 Tax Your Roth Never Sends 💸😳 #shorts #ytshorts #viral (title score 100, hook score 59)
+- format: quiz, look #6, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 54.0s, built in 430s
 - fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/VoXSRjpLW5s (privacy now: private, goes live 2026-12-04T14:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/N1vW5TuHfwg (privacy now: private, goes live 2026-12-05T14:00:00Z UTC)
 
-## Short 2 (slot 14:00 ET = 2026-12-04T19:00:00Z)
-- topic: The raise you don't ask for keeps costing you: a $3,000 (5%) raise on a $60,000 salary, left unasked, never catches up, because every future raise is a percentage of a smaller base (money)
-- inspired by trend: Raise-negotiation theme ('The power of silence when you ask for a raise', 24x its channel) and 'The Comparison' format (277.7x), shown as two coworkers side by side
-- title: The $3,000 Raise You Never Asked For 💸😳 #shorts #ytshorts #viral (title score 100, hook score 60)
+## Short 2 (slot 14:00 ET = 2026-12-05T19:00:00Z)
+- topic: The trade-in trap: rolling $5,000 of negative equity from your old car loan into the new one. You pay interest on a car you no longer own. (money)
+- inspired by trend: -
+- title: What Happens to Your Old Car Loan? 🚗🤔 #shorts #ytshorts #viral (title score 94, hook score 45)
 - format: versus, look #11, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 46.5s, built in 360s
-- fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/2hvpPl6zWco (privacy now: private, goes live 2026-12-04T19:00:00Z UTC)
-
-## Short 3 (slot 18:00 ET = 2026-12-04T23:00:00Z)
-- topic: The premium-gas upsell: the third button on the pump costs a driver whose car only needs regular about $432 a year, and the Short shows what that money grows into if it is invested instead (business)
-- inspired by trend: The 'Comparison' / 'Rich vs Poor' side-by-side pattern (277.7x top performer), plus our own best-performing fee-as-hidden-cost quiz and versus formats. Same two-people, same-car, different-habit structure, applied to a new everyday purchase.
-- title: If Your Car Only Needs Regular: $432 a Year ⛽💸 #shorts #ytshorts #viral (title score 94, hook score 59)
-- format: receipt, look #0, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 51.7s, built in 347s
+- length: 39.2s, built in 382s
 - fact check: (revisions 2) passed
-- uploaded: https://youtube.com/shorts/d5WLrFYThgk (privacy now: private, goes live 2026-12-04T23:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/tPsdlkwNJ3Q (privacy now: private, goes live 2026-12-05T19:00:00Z UTC)
+
+## Short 3 (slot 18:00 ET = 2026-12-05T23:00:00Z)
+- topic: Lifestyle creep: two coworkers get the same raise, and one lets it vanish into spending. A hypothetical raise adds $300 a month to take-home pay. Coworker A absorbs it into spending, and Coworker B sends the whole $300 to a retirement account on the first payday it appears. The Short shows both over 10, 20 and 30 years at a hypothetical 7% return. It also shows a 50/50 split ($150 saved, $150 spent) as the realistic middle path. (money)
+- inspired by trend: The Comparison pattern ('Rich vs Poor: The Truth About Side Hustles', 289x, and 'JOB vs BUSINESS', 31x), shown as two coworkers on the same paycheck and raise. It is tied to the job and income theme that is working this week.
+- title: Same $300 Raise, $0 vs $366,000 💸😳 #shorts #ytshorts #viral (title score 100, hook score 64)
+- format: top3, look #1, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 53.7s, built in 330s
+- fact check: (revisions 1) passed
+- uploaded: https://youtube.com/shorts/rvvsldyL57Q (privacy now: private, goes live 2026-12-05T23:00:00Z UTC)

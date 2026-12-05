@@ -1,23 +1,23 @@
-# Market research (2026-12-04 07:25 UTC)
+# Market research (2026-12-05 07:15 UTC)
 
-Searched: credit card, rich vs poor, inflation, 401k, money tips
+Searched: how companies make money, budgeting, student loans, roth ira, 401k
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 277.7 | 485,921 | The Comparison | [Rich vs Poor: The Truth About Side Hustles](https://youtube.com/shorts/l3pSFuVGUH8) |
-| 116.0 | 116,027 | Unclassified | [Money Come And Goes ✨ #shorts #viral #trending #advice](https://youtube.com/shorts/zEyvXGFUY9s) |
-| 60.6 | 60,560 | Unclassified | [GAME OF "MONEY" #facts#finance#hindifacts](https://youtube.com/shorts/JaJyKLDISi8) |
-| 59.0 | 143,891 | Unclassified | [They Stared at the Poor Man in the Showroom… Then He Drove Out in a PINK Supercar! 😱🩷#usashorts](https://youtube.com/shorts/uNZTeLgjdBM) |
-| 33.4 | 33,356 | The Question | [How much did slaves cost if adjusted for inflation #shorts](https://youtube.com/shorts/YIbTLbJ6xbg) |
-| 32.2 | 32,175 | Unclassified | [Bro Is CAUSING Inflation?! 😲](https://youtube.com/shorts/0-ZL0xGjOBA) |
-| 28.2 | 28,208 | The Statistic | [Could You Beat A Snail For $1,000,000? 🐌 #shorts](https://youtube.com/shorts/qNhtSAZ5ktc) |
-| 24.3 | 34,266 | Unclassified | [Trump Demands a PROBE: the Economy Was Better Than Reported #shorts](https://youtube.com/shorts/rDG6lyWzKJE) |
-| 24.3 | 24,348 | Unclassified | [The power of silence when you ask for a raise #shorts](https://youtube.com/shorts/4D0mqrO9fAI) |
-| 20.5 | 481,170 | Unclassified | [DIY Payment Ring Made from a Credit Card! 😱✨ #Shorts](https://youtube.com/shorts/jDrYzD-JRk4) |
-| 16.7 | 27,671 | Unclassified | [Billionaires' Credit Card 🗿](https://youtube.com/shorts/HBPyrTRUsgY) |
-| 10.7 | 30,167 | Unclassified | [GTA 6 On His Mom's Credit Card](https://youtube.com/shorts/0a1pWZKJdgE) |
-| 10.2 | 37,568 | The Question | [What If You NEVER Pay Your Credit Card?](https://youtube.com/shorts/y2rONlvml2o) |
-| 8.2 | 231,368 | Unclassified | [She really told Dad "freeze her credit card right now"😭💳 #shorts #daddysgirl #funnytoddlermoments](https://youtube.com/shorts/NbfvvnNOtSQ) |
-| 7.6 | 21,667 | The Statistic | [She owes $16,000 and gives money advice 😱 #Shorts #PlotTwist](https://youtube.com/shorts/GoVLWLMVWD0) |
+| 289.0 | 560,726 | The Comparison | [Rich vs Poor: The Truth About Side Hustles](https://youtube.com/shorts/l3pSFuVGUH8) |
+| 76.2 | 162,967 | Unclassified | [Theaters ela sampadestay ? #shorts #ytshorts #business #theater](https://youtube.com/shorts/2FEuEfQRG9c) |
+| 56.7 | 121,315 | Unclassified | [WineShops Dabulu Ela Sampadistru ? #shorts #ytshorts #business](https://youtube.com/shorts/8s-eGYFhFGY) |
+| 36.2 | 36,158 | Unclassified | [Dhaba Business Secret Trick 💰 #animation #money  #shorts #moneymindset](https://youtube.com/shorts/rI7iWfRnq04) |
+| 31.3 | 31,286 | The Comparison | [JOB vs BUSINESS 💰 / The Truth About Making Money! 🔥 #Shorts](https://youtube.com/shorts/JZgLf0Z00kU) |
+| 30.2 | 30,187 | Unclassified | [This Kid Is Outearning Grown Men. #business #motivation #shorts #sales #money](https://youtube.com/shorts/kRyNQtFhqLE) |
+| 29.3 | 35,759 | The Question | [When holiday budget shopping goes wrong #comedy #married #fyp #shorts #viral #shopping#clearance](https://youtube.com/shorts/G5LWidR1vzU) |
+| 28.5 | 430,265 | Unclassified | [The $44K Student Loan Forgiveness Debate 💀💸](https://youtube.com/shorts/NBt6beNQB5Y) |
+| 26.8 | 32,473 | Unclassified | [Kirane Wala.. #shorts #business #animation](https://youtube.com/shorts/rP3OXIMFCJw) |
+| 26.4 | 26,369 | Unclassified | [Everyone Talks, But Nobody Wants to Sacrifice. #business #motivation #money #shorts #sales](https://youtube.com/shorts/O_pPK4NPp58) |
+| 24.0 | 24,017 | Unclassified | [The BUSINESS EMPIRE Of MrBeast! 😳🔥 / His Money Making Strategy #shorts  #systemdecoded #mrbeast](https://youtube.com/shorts/6bMCN3VwdcU) |
+| 14.4 | 63,155 | The Question | [What Was Behind the ‘100x Profit’ Claim About Nobel Hygiene? #shorts #podcast #NobelHygiene](https://youtube.com/shorts/7fjIaBv2PSk) |
+| 0.9 | 84,299 | Unclassified | [I Checked My 401(k)… BIG Mistake! 😂💸 #funny #relatable #shorts](https://youtube.com/shorts/_dRt42gyfeY) |
+| 0.1 | 34,712 | Unclassified | [Christmas Budget Problem 🎄 @momlifewithdayna](https://youtube.com/shorts/2FQFwo5zyGo) |
+| 0.0 | 24,839 | Unclassified | [Forgive Student Loan INTEREST, PAY BACK the Principal #shorts](https://youtube.com/shorts/0GhfqYIpjik) |
 
-Top hashtags: #shorts #creditcard #funny #moneytips #comedy #finance #money #viral #meme #usa #inflation #sherubhai #facts #trending #comedyshorts
+Top hashtags: #shorts #business #money #motivation #financialfreedom #moneymindset #ytshorts #viral #sales #businessmindset #telugu #mindset #youtubeshorts #hardwork #entrepreneurship
