@@ -1,4 +1,4 @@
-# Last run (2026-12-05 07:34 UTC)
+# Last run (2026-12-06 07:37 UTC)
 
 ## Setup check
 - secret `OPENROUTER_API_KEY`: OK
@@ -15,33 +15,40 @@
     "errors": [
   )
 
-## Own channel: 37 past Shorts checked, best so far 73 views
+## Own channel: 38 past Shorts checked, best so far 73 views
 
-## Market research: OK, 15 trending Shorts analysed (see reports/research.md)
+## Market research: OK, 20 trending Shorts analysed (see reports/research.md)
 
-## Short 1 (slot 09:00 ET = 2026-12-05T14:00:00Z)
-- topic: The tax bill your Roth IRA never sends: $250 a month for 30 years at a hypothetical 7% return, shown as a side-by-side comparison of two savers. Both put in the same after-tax money. One uses a Roth IRA and one uses a regular taxable brokerage account. In the taxable account, the growth is hit with a hypothetical 15% capital-gains tax when sold. In the Roth, qualified withdrawals owe $0 on that growth. The Short shows the dollar gap, then the fix. (money)
-- inspired by trend: The Comparison pattern ('Rich vs Poor', 'JOB vs BUSINESS') is the top performer this week, so this is a two-person side-by-side where the only difference is the account type. It uses a fresh retirement-account situation (the Roth IRA) that is not covered above.
-- title: The $32,000 Tax Your Roth Never Sends 💸😳 #shorts #ytshorts #viral (title score 100, hook score 59)
-- format: quiz, look #6, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 54.0s, built in 430s
+## Short 1 (slot 09:00 ET = 2026-12-06T14:00:00Z)
+- FAILED: could not produce a verified script: repeat blocked: hook opens with the same words as an earlier video ("stop. before you")
+```
+Traceback (most recent call last):
+  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 214, in main
+    out = make_short(True, publish_at=t, res=res, avoid=made, lessons=lessons); lines += out; done += 1
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 136, in make_short
+    script = script_gen.generate(hist, trends=research.summary_for_prompt(res) if res else None,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/script_gen.py", line 399, in generate
+    raise RuntimeError(f"could not produce a verified script: {last_err}")
+RuntimeError: could not produce a verified script: repeat blocked: hook opens with the same words as an earlier video ("stop. before you")
+
+```
+
+## Short 2 (slot 14:00 ET = 2026-12-06T19:00:00Z)
+- topic: The Social Security age trap: a hypothetical $2,000-a-month benefit at full retirement age (67) becomes $1,400 a month if you claim at 62 and $2,480 if you wait until 70. The Short shows that 62-vs-70 gap in yearly and lifetime dollars, plus the age where the two choices break even. The fix is to check your own numbers at ssa.gov today. (money)
+- inspired by trend: The 'No Income, No Support! What Can Elderly Parents Do?' and 'Gold Loan Shocking Reality' themes: older Americans running out of income, and one money decision that locks in a big difference. Done as a clean numbers comparison rather than a story, with a fresh provable number.
+- title: The Social Security Click Worth $124,800 💰⏳ #shorts #ytshorts #viral (title score 100, hook score 70)
+- format: receipt, look #0, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 47.6s, built in 317s
 - fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/N1vW5TuHfwg (privacy now: private, goes live 2026-12-05T14:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/0RWdvD36JHg (privacy now: private, goes live 2026-12-06T19:00:00Z UTC)
 
-## Short 2 (slot 14:00 ET = 2026-12-05T19:00:00Z)
-- topic: The trade-in trap: rolling $5,000 of negative equity from your old car loan into the new one. You pay interest on a car you no longer own. (money)
-- inspired by trend: -
-- title: What Happens to Your Old Car Loan? 🚗🤔 #shorts #ytshorts #viral (title score 94, hook score 45)
+## Short 3 (slot 18:00 ET = 2026-12-06T23:00:00Z)
+- topic: The pod-coffee markup: a hypothetical $0.80 single-serve pod holds about 10 grams of coffee, which works out to roughly $36 a pound. The same coffee as a $10, 12-oz ground bag is about $13 a pound. At 2 cups a day, the habit costs about $584 a year vs about $215. The Short then shows what the ~$369 yearly gap becomes if invested at a hypothetical 7% over 10 years. Fix today: check your last 3 months of grocery and Amazon orders for pod spend, find the unit price (per ounce or per pound) on the shelf tag, and set an automatic transfer of the monthly gap (about $31) to savings on payday. (business)
+- inspired by trend: The 'Question' hook pattern, plus the 'Shocking Reality' and 'money saving hack' themes, made our own with a unit-price reveal on a daily habit viewers are living right now
+- title: A Coffee Pod Can Cost $36 a Pound ☕💸 #shorts #ytshorts #viral (title score 100, hook score 55)
 - format: versus, look #11, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 39.2s, built in 382s
-- fact check: (revisions 2) passed
-- uploaded: https://youtube.com/shorts/tPsdlkwNJ3Q (privacy now: private, goes live 2026-12-05T19:00:00Z UTC)
-
-## Short 3 (slot 18:00 ET = 2026-12-05T23:00:00Z)
-- topic: Lifestyle creep: two coworkers get the same raise, and one lets it vanish into spending. A hypothetical raise adds $300 a month to take-home pay. Coworker A absorbs it into spending, and Coworker B sends the whole $300 to a retirement account on the first payday it appears. The Short shows both over 10, 20 and 30 years at a hypothetical 7% return. It also shows a 50/50 split ($150 saved, $150 spent) as the realistic middle path. (money)
-- inspired by trend: The Comparison pattern ('Rich vs Poor: The Truth About Side Hustles', 289x, and 'JOB vs BUSINESS', 31x), shown as two coworkers on the same paycheck and raise. It is tied to the job and income theme that is working this week.
-- title: Same $300 Raise, $0 vs $366,000 💸😳 #shorts #ytshorts #viral (title score 100, hook score 64)
-- format: top3, look #1, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 53.7s, built in 330s
+- length: 45.0s, built in 342s
 - fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/rvvsldyL57Q (privacy now: private, goes live 2026-12-05T23:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/_U_iYrYyclM (privacy now: private, goes live 2026-12-06T23:00:00Z UTC)
