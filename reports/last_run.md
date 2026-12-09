@@ -1,4 +1,4 @@
-# Last run (2026-12-08 07:41 UTC)
+# Last run (2026-12-09 08:09 UTC)
 
 ## Setup check
 - secret `OPENROUTER_API_KEY`: OK
@@ -19,29 +19,29 @@
 
 ## Market research: OK, 20 trending Shorts analysed (see reports/research.md)
 
-## Short 1 (slot 09:00 ET = 2026-12-08T14:00:00Z)
-- topic: The PMI toll: a hypothetical $400,000 home bought with 5% down charges a monthly insurance fee that protects the bank, not you, and runs for about 10 years unless you ask for it to end (money)
-- inspired by trend: The 'Muft Ki Chai, 15 Saal Baad 3.9 Crore Ka Bill' pattern (a small recurring charge that adds up to a shocking total), plus the proven 'Comparison' format and our own best-performing 'hidden monthly fee' quiz hook ($12 bank fee). The Short asks viewers to guess how long the fee lasts, then shows the total.
-- title: How to Ask to Cancel PMI at 80% 🏠😳 #shorts #ytshorts #viral (title score 100, hook score 57)
-- format: quiz, look #11, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 50.8s, built in 342s
+## Short 1 (slot 09:00 ET = 2026-12-09T14:00:00Z)
+- topic: The first-owner tax: a hypothetical $40,000 new car loses about $8,000 in year one, so a 3-year-old twin costs far less. The Short compares the loan and what the savings could grow into if invested. (business)
+- inspired by trend: 'How rich people buy cars at half price' (The Question hook, 229x its channel) and 'Cheap Paint vs Good Paint' (The Comparison). Our version opens with a question and delivers a side-by-side comparison with hypothetical, calculator-proven numbers. It is not a copy and it avoids the covered car-loan topics (stretched terms, credit scores, 0% APR, trade-in negative equity, 20/4/10).
+- title: The $8,000 Tax on New Car Smell (Hypothetical) 🚗💸 #shorts #ytshorts #viral (title score 94, hook score 55)
+- format: quiz, look #13, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 50.9s, built in 473s
 - fact check: (revisions 2) passed
-- uploaded: https://youtube.com/shorts/1fIf9vY7aLA (privacy now: private, goes live 2026-12-08T14:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/BQGu-xBdCG4 (privacy now: private, goes live 2026-12-09T14:00:00Z UTC)
 
-## Short 2 (slot 14:00 ET = 2026-12-08T19:00:00Z)
-- topic: The $10-a-week lottery habit vs. the same $10 a week invested. A hypothetical $10 a week buys 5 Powerball plays, about 7,800 plays in 30 years, and still leaves roughly 1-in-37,000 odds of ever hitting the jackpot. The same money invested at a hypothetical 7% return becomes a real balance. Shown as a side-by-side Comparison of two coworkers. (money)
-- inspired by trend: The Comparison pattern ('JOB vs BUSINESS', 'Cheap vs Premium: who makes more?') combined with the small-habit-becomes-huge-compounding pattern ('Muft Ki Chai, 15 Saal Baad 3.9 Crore Ka Bill'). It is shown as two coworkers with the same $10 a week and different destinations.
-- title: $10 a Week: Lottery vs $53,000 🎟️💸 #shorts #ytshorts #viral (title score 100, hook score 52)
-- format: story, look #10, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 50.2s, built in 166s
-- fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/GajRsjCWigg (privacy now: private, goes live 2026-12-08T19:00:00Z UTC)
+## Short 2 (slot 14:00 ET = 2026-12-09T19:00:00Z)
+- topic: The bill your mortgage statement never shows: a hypothetical $400,000 home and the common 1%-a-year maintenance rule of thumb. That is about $4,000 a year, or $333 a month. It is compared with a surprise $8,000 repair (roof, HVAC or similar) put on a 24% APR credit card and paid at $200 a month, versus a home-repair fund that saves about $333 a month for 24 months and pays $0 interest. Fix today: open your budget and add a 'house repairs' line. Set an automatic payday transfer to a separate savings bucket, starting with 0.25% of your home's value a year if 1% is too steep. Then write down the age of your roof, water heater and HVAC so you know which bill is coming first. (money)
+- inspired by trend: 'Same Income, Different Savings: Fix Your Money Leaks' (hidden money leaks) combined with 'The Question' hook pattern ('How rich people buy cars at half price') and the 'Cheap vs Good' comparison format. The hook asks a question the viewer can't answer: 'What does your house cost per month that your mortgage doesn't show?'
+- title: The $4,000 Bill Your Mortgage Hides 🏠😳 #shorts #ytshorts #viral (title score 100, hook score 60)
+- format: story, look #7, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 50.0s, built in 241s
+- fact check: (revisions 2) passed
+- uploaded: https://youtube.com/shorts/7XSVib7m2KI (privacy now: private, goes live 2026-12-09T19:00:00Z UTC)
 
-## Short 3 (slot 18:00 ET = 2026-12-08T23:00:00Z)
-- topic: The annual-fee card that has to earn its keep: a hypothetical $95-a-year card paying 2% back vs. a $0-fee card paying 1.5% back. The extra 0.5% only covers the fee if you put about $19,000 a year on the card. At $12,000 a year, the 'premium' card loses money. At $24,000 a year, it nets only about $25. Fix today: find the annual fee line on your card statement, pull your 12-month spend total from the card's year-end summary, and run the break-even. Downgrade or switch to a no-fee card if you fall short, and call the issuer to ask about a downgrade before the fee posts again. (money)
-- inspired by trend: The 'Comparison' pattern (e.g. 'Cheap vs Premium: Who Makes More Money?'). It is shown as two cards side by side, with a break-even number and a fee-vs-rewards reveal. No stat is borrowed from the research.
-- title: Your $95 Card May Lose to a Free One 💳😳 #shorts #ytshorts #viral (title score 100, hook score 51)
-- format: versus, look #0, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 47.2s, built in 507s
+## Short 3 (slot 18:00 ET = 2026-12-09T23:00:00Z)
+- topic: The minimum-payment trap: a hypothetical $5,000 credit card balance at 24% APR, paid at the card's minimum, vs. a fixed $200 a month. The Short shows how many years the minimum keeps you paying and how much interest it adds, then how much sooner and cheaper a steady payment finishes. It ends with a fix the viewer can do today. (money)
+- inspired by trend: Comparison hook ('Cheap Paint vs Good Paint', 20.6x), plus the 'Same Income, Different Savings: Fix Your Money Leaks' pattern. The Short is a side-by-side of two payment habits on the same card. It opens with a question hook, 'How long does the minimum really take?'
+- title: The $5,000 Card That Takes 19.5 Years 💳😱 #shorts #ytshorts #viral (title score 100, hook score 61)
+- format: receipt, look #0, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 50.3s, built in 252s
 - fact check: (revisions 1) passed
-- uploaded: https://youtube.com/shorts/gg12kMZx72w (privacy now: private, goes live 2026-12-08T23:00:00Z UTC)
+- uploaded: https://youtube.com/shorts/J_1iN-zl-aY (privacy now: private, goes live 2026-12-09T23:00:00Z UTC)

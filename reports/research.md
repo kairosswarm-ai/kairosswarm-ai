@@ -1,23 +1,23 @@
-# Market research (2026-12-08 07:23 UTC)
+# Market research (2026-12-09 07:52 UTC)
 
-Searched: budgeting, taxes, compound interest, how companies make money, business facts
+Searched: car loan, mortgage, personal finance, credit card debt, taxes
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 147.3 | 265,058 | Unclassified | [The Profitable Business Behind the Common Aloe Vera Plant🤔 #facts](https://youtube.com/shorts/SZw9XCcxXXw) |
-| 125.1 | 125,058 | Unclassified | [Steve Jobs' 19-Second Pause Reveals a Powerful Leadership Lesson!  #businessnews #businessfacts](https://youtube.com/shorts/LeEb2uqBp5s) |
-| 104.3 | 297,313 | Unclassified | [Biryani Ammuthu Ela Sampadistaru? #shorts #ytshorts #business #biryani](https://youtube.com/shorts/m8NygGjw9U0) |
-| 80.0 | 79,950 | Unclassified | [Warren Buffett's secret weapon…  #facts](https://youtube.com/shorts/kJSzO8n-smM) |
-| 55.3 | 157,554 | Unclassified | [WineShops Dabulu Ela Sampadistru ? #shorts #ytshorts #business](https://youtube.com/shorts/8s-eGYFhFGY) |
-| 40.5 | 40,477 | The List | [20 Rupees Budget Friendly Diet #shorts](https://youtube.com/shorts/1jVkZowKIHU) |
-| 36.2 | 36,151 | Unclassified | [The BUSINESS EMPIRE Of MrBeast! 😳🔥 / His Money Making Strategy #shorts  #systemdecoded #mrbeast](https://youtube.com/shorts/6bMCN3VwdcU) |
-| 35.2 | 35,231 | Unclassified | [Muft Ki Chai, 15 Saal Baad 3.9 Crore Ka Bill! #UrduKahani #Shorts #CompoundInterest](https://youtube.com/shorts/HgWdWT6J0xc) |
-| 34.7 | 34,710 | The Comparison | [JOB vs BUSINESS 💰 / The Truth About Making Money! 🔥 #Shorts](https://youtube.com/shorts/JZgLf0Z00kU) |
-| 28.0 | 59,971 | The Comparison | [Cheap vs Premium Business: Who Makes More Money? 💰🤯#Shorts#BTS#strivingforjannah#shortsfeed#youtubes](https://youtube.com/shorts/pmQAiOOCOCk) |
-| 23.1 | 80,394 | The Comparison | [MakeMyTrip vs Taj Hotels: Who Makes More Money? 😳 CEO Reveals the Numbers! #nikhilkamath](https://youtube.com/shorts/vIocuPJ0Iag) |
-| 22.4 | 22,415 | Unclassified | [America, India, Japan are all in debt. So who's lending? #shorts](https://youtube.com/shorts/RiIjD4M4SMs) |
-| 16.7 | 30,944 | Unclassified | [This Town Taxes You for NOT Smiling 💀](https://youtube.com/shorts/AqugyzqnPsY) |
-| 14.7 | 64,399 | The Question | [What Was Behind the ‘100x Profit’ Claim About Nobel Hygiene? #shorts #podcast #NobelHygiene](https://youtube.com/shorts/7fjIaBv2PSk) |
-| 11.8 | 61,602 | Unclassified | [Duniya Ke 3 Sabse Ameer Insaan! 💰🌍 Elon Musk, Jeff Bezos & Larry Page #facts](https://youtube.com/shorts/YW5m3dAJt0Y) |
+| 229.3 | 229,342 | The Question | [How rich people buy cars at half price](https://youtube.com/shorts/JHGzOBIWIRw) |
+| 147.9 | 147,891 | Unclassified | [She Called Her Mom to Confess. Mom Had a Number Ready. / Financial Audit #shorts](https://youtube.com/shorts/5GfhcVNQtLE) |
+| 125.3 | 3,044,583 | Unclassified | [Extra Mortgage Payments Can Save Years! #funny #comedy #jokes #fyp #shorts #memes #reels #trending](https://youtube.com/shorts/4rvM9txr5Tw) |
+| 101.7 | 101,721 | Unclassified | [Gold Fall Trigger Auction Of Gold Loan Accounts #shorts](https://youtube.com/shorts/hrPb9kijvd4) |
+| 37.3 | 298,392 | Unclassified | [No Income, No Support! What Can Elderly Parents Do? 😢 #Shorts.](https://youtube.com/shorts/4L36fAFTNdY) |
+| 33.0 | 588,059 | Unclassified | [Extra Mortgage Payments Save Years!#funny #comedy #jokes #fyp #shorts #short #memes #reels #trending](https://youtube.com/shorts/DjcTdgfZrjc) |
+| 32.7 | 32,696 | The Statistic | [Angus Taylor vs Albanese: "$30,000 a Year" Mortgage Clash 🔥 Speaker Steps In / Question Time](https://youtube.com/shorts/oRbgogjqWfY) |
+| 32.7 | 32,662 | The List | [15 ETFs Ranked: S&P 500, Nasdaq, Dividend & More #Shorts](https://youtube.com/shorts/-JJP5y9PaHo) |
+| 31.6 | 31,550 | Unclassified | [Same Income, Different Savings: Fix Your Money Leaks #animation #animatedshorts #2danimation](https://youtube.com/shorts/-ZPu26QfqaE) |
+| 25.9 | 25,910 | Unclassified | [Entitled To His Parents' Money Financial Audit #shorts](https://youtube.com/shorts/01AhhYlmWmA) |
+| 20.8 | 26,574 | Unclassified | [Underconsumption Core: Why Buying Less Is the New Financial Flex! 💸](https://youtube.com/shorts/BqZFh76tKxI) |
+| 20.6 | 20,576 | The Comparison | [Cheap Paint vs Good Paint #shorts](https://youtube.com/shorts/XRf49kaARaE) |
+| 5.6 | 1,390,795 | Unclassified | [Kai Had ENOUGH of the Fanum Tax 😭 #kaicenat #shorts](https://youtube.com/shorts/mI72Bw18FbY) |
+| 4.8 | 80,667 | The Question | [Why Indian Cars Keep Getting Wider (It's a Tax Game) 🚗 #shorts](https://youtube.com/shorts/Lo0V9rTQ49E) |
+| 4.7 | 567,881 | Unclassified | [Dwight Howard: What Does an NBA Contract Really Pay? #shorts](https://youtube.com/shorts/dvf1nQ6HIzo) |
 
-Top hashtags: #shorts #youtubeshorts #viral #viralshorts #business #trending #viralvideo #money #shortsfeed #ytshorts #facts #tollywood #moviefacts #telugumovies #southindiancinema
+Top hashtags: #shorts #personalfinance #moneytips #financialliteracy #trending #carloan #cars #fyp #short #comedy #funnyshorts #humor #funny #youtubeshorts #investing
