@@ -1,23 +1,23 @@
-# Market research (2026-12-11 07:52 UTC)
+# Market research (2026-12-12 07:37 UTC)
 
-Searched: credit card debt, budgeting, business facts, personal finance, saving money
+Searched: insurance, business facts, how companies make money, taxes, side hustle
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 577.8 | 577,813 | Unclassified | [Tujhya Vayanusar Tujhyakade Evde Paise Aahet Ka?  #viral #shorts](https://youtube.com/shorts/A1e7hcluGL8) |
-| 360.7 | 872,929 | Unclassified | [Business Mindset Moral Story #shorts](https://youtube.com/shorts/xDeKUCRWNFs) |
-| 237.4 | 237,423 | Unclassified | [She Called Her Mom to Confess. Mom Had a Number Ready. / Financial Audit #shorts](https://youtube.com/shorts/5GfhcVNQtLE) |
-| 159.0 | 168,506 | The Question | [How Much McDonald’s Stock Would It Take to Earn $500 a Month? #investing](https://youtube.com/shorts/4NPs-xuyN30) |
-| 124.0 | 306,255 | Unclassified | [The Profitable Business Behind the Common Aloe Vera Plant🤔 #facts](https://youtube.com/shorts/SZw9XCcxXXw) |
-| 116.4 | 116,416 | The Statistic | [Same $10,000, Three Different Lives: What Made the Difference?](https://youtube.com/shorts/IPwN1ZCEvD4) |
-| 107.3 | 107,327 | Unclassified | [FREE Chhole Kulche?! 😳 #animation #money #shorts #moneymindset](https://youtube.com/shorts/ME87YLf9RTo) |
-| 79.0 | 289,900 | Unclassified | [SHE WAS A MILLIONAIRE. SHE DIED WITH ALMOST NOTHING. #blackhistory #facts #history #ragstoriches](https://youtube.com/shorts/YSfDg9iebhE) |
-| 70.1 | 70,073 | Unclassified | [Big Wedding or Big Wealth? 💰🏡 The Smartest Financial Decision! #Shorts](https://youtube.com/shorts/QBawJu-2zJw) |
-| 50.7 | 50,691 | Unclassified | [Day 104 of My 365-Day Saving Challenge 💵 #savingmoney #savingschallenge #savingschallenges](https://youtube.com/shorts/9Uh631XAMjs) |
-| 37.7 | 37,651 | Unclassified | [Stretch Your Legs to Your Blanket 🛏️❄️ #shorts](https://youtube.com/shorts/5ymWV4k0pOo) |
-| 35.2 | 35,183 | The List | [15 ETFs Ranked: S&P 500, Nasdaq, Dividend & More #Shorts](https://youtube.com/shorts/-JJP5y9PaHo) |
-| 34.1 | 34,078 | Unclassified | [#foryou #viral #fyb #shorts](https://youtube.com/shorts/KTjJNfJr2ok) |
-| 27.5 | 27,497 | Unclassified | [Entitled To His Parents' Money Financial Audit #shorts](https://youtube.com/shorts/01AhhYlmWmA) |
-| 20.5 | 20,498 | Unclassified | [She says her paycheck isn't for the bills 🤡](https://youtube.com/shorts/w2-5uvb1iaI) |
+| 361.6 | 929,254 | Unclassified | [Business Mindset Moral Story #shorts](https://youtube.com/shorts/xDeKUCRWNFs) |
+| 331.2 | 1,205,648 | Unclassified | [Unlimited Chicken Thali Business: The Owner's Real Math 💰 #shorts](https://youtube.com/shorts/mjNO8_HgPP4) |
+| 229.1 | 229,096 | The Question | [Why Gyms Make Money When You Don't Go Fictional Story #shorts](https://youtube.com/shorts/f_LuqH748b4) |
+| 118.1 | 322,353 | Unclassified | [The Profitable Business Behind the Common Aloe Vera Plant🤔 #facts](https://youtube.com/shorts/SZw9XCcxXXw) |
+| 106.8 | 106,801 | The Question | [Why Does Coca-Cola Pay Warren Buffett's Company $2.3 Million a Day?](https://youtube.com/shorts/yJZvHVe2dvk) |
+| 87.5 | 384,910 | Unclassified | [SHE WAS A MILLIONAIRE. SHE DIED WITH ALMOST NOTHING. #blackhistory #facts #history #ragstoriches](https://youtube.com/shorts/YSfDg9iebhE) |
+| 58.1 | 189,500 | Unclassified | [The most underrated boring business right now #shorts](https://youtube.com/shorts/xGZXbrPYsjE) |
+| 44.6 | 44,569 | The Question | [Why Your Insurance Punishes You for Missing a Deer #cars #shorts](https://youtube.com/shorts/J3IVb-_m3-o) |
+| 43.9 | 43,867 | The Question | [How PhonePe makes money on free UPI #upi #fintech](https://youtube.com/shorts/AnJ8XmK-8XI) |
+| 43.3 | 43,340 | The Question | [How Do All-You-Can-Eat Buffets Make Money? 🍽️](https://youtube.com/shorts/OgwxuYBFMb8) |
+| 36.7 | 40,402 | The Question | [Why I stopped charging by the hour ⏳😎 #shorts #trades #sidehustle](https://youtube.com/shorts/zgHpaKZH8tU) |
+| 26.7 | 26,687 | Unclassified | [Great side hustle for nice outdoor days. #shorts](https://youtube.com/shorts/byActG0PW5A) |
+| 25.8 | 60,477 | The Comparison | [Cheap vs Premium Business: Who Makes More Money? 💰🤯#Shorts#BTS#strivingforjannah#shortsfeed#youtubes](https://youtube.com/shorts/pmQAiOOCOCk) |
+| 25.5 | 44,831 | Unclassified | [I Fired My Highest-Paid Employee to Save Money. It Backfired. #shorts](https://youtube.com/shorts/AiY42hMMPVw) |
+| 25.4 | 38,050 | The Question | [How You Started an Egg Farm With Six Chickens](https://youtube.com/shorts/7spiQPpOBSw) |
 
-Top hashtags: #shorts #personalfinance #money #viral #facts #youtubeshorts #investing #motivation #mindset #budgeting #moneytips #financialaudit #calebhammer #trendingshorts #moneymindset
+Top hashtags: #shorts #business #sidehustle #motivation #viral #money #facts #youtubeshorts #entrepreneur #funny #smallbusiness #trending #mindset #viralvideo #comedy
