@@ -1,4 +1,4 @@
-# Last run (2026-12-13 08:23 UTC)
+# Last run (2026-12-14 08:38 UTC)
 
 ## Setup check
 - secret `OPENROUTER_API_KEY`: OK
@@ -19,43 +19,29 @@
 
 ## Market research: OK, 20 trending Shorts analysed (see reports/research.md)
 
-## Short 1 (slot 09:00 ET = 2026-12-13T14:00:00Z)
-- FAILED: could not produce a verified script: structure: ['The video must have 5 to 9 scenes (it has 10). Split long beats into separate scenes.', 'Scene 5 caption is too long; max 14 words.', 'Scene 8 caption is too long; max 14 words.']
-```
-Traceback (most recent call last):
-  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 214, in main
-    out = make_short(True, publish_at=t, res=res, avoid=made, lessons=lessons); lines += out; done += 1
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 136, in make_short
-    script = script_gen.generate(hist, trends=research.summary_for_prompt(res) if res else None,
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/script_gen.py", line 399, in generate
-    raise RuntimeError(f"could not produce a verified script: {last_err}")
-RuntimeError: could not produce a verified script: structure: ['The video must have 5 to 9 scenes (it has 10). Split long beats into separate scenes.', 'Scene 5 caption is too long; max 14 words.', 'Scene 8 caption is too long; max 14 words.']
+## Short 1 (slot 09:00 ET = 2026-12-14T14:00:00Z)
+- topic: The forgotten subscriptions: six auto-renewing charges averaging $12 a month (streaming, apps, trials you never cancelled) quietly cost $72 a month, or $864 a year. The Short asks viewers to guess what that is worth over 10 and 30 years if the $72 were invested instead. Fix today: search your last 3 months of bank and card statements for recurring charges, cancel what you haven't used in 30 days, and set an automatic payday transfer of the monthly savings. (money)
+- inspired by trend: 'Same $10,000, Three Different Lives' (The Statistic) and our own best quiz-style hook ('can you guess...'). Both build on one small recurring number that turns into a big, surprising total.
+- title: 6 Forgotten Charges, $864 a Year 💸😳 #shorts #ytshorts #viral (title score 100, hook score 55)
+- format: receipt, look #2, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 53.9s, built in 402s
+- fact check: (revisions 1) passed
+- uploaded: https://youtube.com/shorts/P5dVrbfJx8o (privacy now: private, goes live 2026-12-14T14:00:00Z UTC)
 
-```
+## Short 2 (slot 14:00 ET = 2026-12-14T19:00:00Z)
+- topic: The Rule of 72 works in both directions: the same math that doubles your savings in about 10 years doubles an unpaid 24% card balance in about 3. (money)
+- inspired by trend: 'Same $10,000, Three Different Lives' (The Statistic, 278.8x): one fixed number placed in different situations, shown side by side. It also uses the quiz-hook shape that is our best format ('How long until it doubles?'), with a fresh angle.
+- title: Your 24% Card Doubles in 3 Years 📈😳 #shorts #ytshorts #viral (title score 100, hook score 59)
+- format: story, look #3, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
+- length: 52.0s, built in 159s
+- fact check: (revisions 1) passed
+- uploaded: https://youtube.com/shorts/JFkmY88xICw (privacy now: private, goes live 2026-12-14T19:00:00Z UTC)
 
-## Short 2 (slot 14:00 ET = 2026-12-13T19:00:00Z)
-- topic: The refinance reset: you drop your mortgage rate a full point and your monthly payment falls by about $320. The new 30-year clock and the closing costs can still make the loan cost MORE overall. Hypothetical example: $300,000 left on a 7.5% mortgage with 25 years to go, refinanced into a new 30-year loan at 6.5% with $6,000 in closing costs. (money)
-- inspired by trend: The Question hook ('Why Your Insurance Punishes You...', 'How Much ... Would It Take...') plus the 'Same $10,000, Three Different Lives' and 'Extra Mortgage Payments Save Years' pattern. One balance, several choices, very different outcomes. Framed as a quiz: 'Rate drops a full point. Do you save?'
-- title: Why Your Refinance May Cost $23,500 More 🏠💸 #shorts #ytshorts #viral (title score 100, hook score 70)
+## Short 3 (slot 18:00 ET = 2026-12-14T23:00:00Z)
+- topic: The $10,000 sitting in a 0.01% savings account: same money, three different savings rates (money)
+- inspired by trend: 'Same $10,000, Three Different Lives' (The Statistic pattern, 278.8x its channel) plus the 'Never tell them...' style blunt-claim opener. This is our own version using a savings-rate comparison, which none of our covered topics use.
+- title: Your $10,000 Earns $1 a Year 💸😳 #shorts #ytshorts #viral (title score 100, hook score 61)
 - format: versus, look #8, images: {'ai': 0, 'fallback': 0, 'cache': 0, 'mode': 'sober'}
-- length: 51.2s, built in 409s
-- fact check: (revisions 2) passed
-- uploaded: https://youtube.com/shorts/jQUcUCGWFKw (privacy now: private, goes live 2026-12-13T19:00:00Z UTC)
-
-## Short 3 (slot 18:00 ET = 2026-12-13T23:00:00Z)
-- FAILED: could not produce a verified script: repeat blocked: hook opens with the same words as an earlier video ("stop. before you")
-```
-Traceback (most recent call last):
-  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 214, in main
-    out = make_short(True, publish_at=t, res=res, avoid=made, lessons=lessons); lines += out; done += 1
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/main.py", line 136, in make_short
-    script = script_gen.generate(hist, trends=research.summary_for_prompt(res) if res else None,
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/kairosswarm-ai/kairosswarm-ai/src/script_gen.py", line 399, in generate
-    raise RuntimeError(f"could not produce a verified script: {last_err}")
-RuntimeError: could not produce a verified script: repeat blocked: hook opens with the same words as an earlier video ("stop. before you")
-
-```
+- length: 54.1s, built in 323s
+- fact check: (revisions 1) passed
+- uploaded: https://youtube.com/shorts/g1E6APQHHLM (privacy now: private, goes live 2026-12-14T23:00:00Z UTC)
