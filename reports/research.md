@@ -1,23 +1,23 @@
-# Market research (2026-12-14 08:23 UTC)
+# Market research (2026-12-15 07:58 UTC)
 
-Searched: side hustle, credit card debt, saving money, personal finance, budgeting
+Searched: rich vs poor, credit card, credit card debt, saving money, business facts
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 325.0 | 324,972 | Unclassified | [She Called Her Mom to Confess. Mom Had a Number Ready. / Financial Audit #shorts](https://youtube.com/shorts/5GfhcVNQtLE) |
-| 278.8 | 278,811 | The Statistic | [Same $10,000, Three Different Lives: What Made the Difference?](https://youtube.com/shorts/IPwN1ZCEvD4) |
-| 133.9 | 210,291 | The List | [4 Golden Money Rules for Peace & Respect in Life / UFB Voice #shorts](https://youtube.com/shorts/SR65od4-YqM) |
-| 96.4 | 96,427 | Unclassified | [Imagine Being Turned Into THIS Just To Save Money... #shorts #scifi #comedy](https://youtube.com/shorts/sz8b7MJCWoo) |
-| 67.2 | 123,565 | The Question | [How You Started a Mowing Business With One Overgrown Yard](https://youtube.com/shorts/WdO2GwiOB7M) |
-| 65.0 | 65,036 | The Impossible Claim | [Never tell them what you made before #shorts](https://youtube.com/shorts/H_-UkISWmpw) |
-| 57.7 | 189,795 | Unclassified | [The most underrated boring business right now #shorts](https://youtube.com/shorts/xGZXbrPYsjE) |
-| 57.6 | 57,619 | The Statistic | [Papa Ki "Simple" Shaadi 😂 Budget 419%! #shorts](https://youtube.com/shorts/aTzUZ2bt_f8) |
-| 46.7 | 46,702 | Unclassified | [Stretch Your Legs to Your Blanket 🛏️❄️ #shorts](https://youtube.com/shorts/5ymWV4k0pOo) |
-| 41.1 | 41,061 | Unclassified | [My DAD promised my SAVINGS to my sister?! #reddit #shorts #redditstories #storytime](https://youtube.com/shorts/TN8XBrZYDIM) |
-| 38.2 | 80,269 | Unclassified | [This Piggy Bank Makes Saving Money Addictive #shorts](https://youtube.com/shorts/d8uv8FnuGCQ) |
-| 36.0 | 36,031 | The List | [15 ETFs Ranked: S&P 500, Nasdaq, Dividend & More #Shorts](https://youtube.com/shorts/-JJP5y9PaHo) |
-| 27.1 | 27,064 | Unclassified | [India's 10 Most Powerful People, Ranked #Shorts](https://youtube.com/shorts/AKI1pTMJW3I) |
-| 26.7 | 26,720 | Unclassified | [Great side hustle for nice outdoor days. #shorts](https://youtube.com/shorts/byActG0PW5A) |
-| 24.9 | 46,079 | The Question | [Why I stopped charging by the hour ⏳😎 #shorts #trades #sidehustle](https://youtube.com/shorts/zgHpaKZH8tU) |
+| 634.1 | 830,636 | Unclassified | [Senior Citizen Savings Scheme 21 Lacs Deposit Calculation 🌎#money #investment](https://youtube.com/shorts/9zQUhUdvsyQ) |
+| 298.4 | 1,476,905 | Unclassified | [Unlimited Chicken Thali Business: The Owner's Real Math 💰 #shorts](https://youtube.com/shorts/mjNO8_HgPP4) |
+| 242.2 | 1,457,775 | Unclassified | [They Laughed at Poor Bacon… Then He Built a HOT DOG EMPIRE! 😱🌭 #roblox  #shorts](https://youtube.com/shorts/rfDQY7pdURk) |
+| 124.5 | 124,529 | Unclassified | [Imagine Being Turned Into THIS Just To Save Money... #shorts #scifi #comedy](https://youtube.com/shorts/sz8b7MJCWoo) |
+| 111.3 | 212,508 | Unclassified | [Train Sarkar Ki, Par ₹1,393 Cr IRCTC Kaise Kamati Hai? / #shorts #shortsfeed #irctc #railway](https://youtube.com/shorts/OkOxqNrR6bM) |
+| 100.2 | 297,643 | The Mistake | [Stop Chasing a Job and Start Building Your Own Income #shorts](https://youtube.com/shorts/Fyq_czj564c) |
+| 89.1 | 536,460 | Unclassified | [They Laughed at Poor Bacon… Then He Saved a Millionaire’s Plane! 😱✈️ #roblox  #shorts](https://youtube.com/shorts/0iottxxoHNc) |
+| 79.3 | 169,726 | Unclassified | [This Piggy Bank Makes Saving Money Addictive #shorts](https://youtube.com/shorts/d8uv8FnuGCQ) |
+| 60.9 | 95,015 | The Question | [Why the SIM Card Is Disappearing #Shorts](https://youtube.com/shorts/RPeHLS-KlG4) |
+| 41.9 | 41,881 | Unclassified | [I Rewrote My Bank's Contract 💳 #shorts #story #fineprint](https://youtube.com/shorts/02Hif_i-DXk) |
+| 35.5 | 119,423 | Unclassified | [Miththu Saves Money to Buy a Winter Hat! 🦜🧢❤️ / Grandma & Parrot #shorts #WinterFun #YouTubeShorts](https://youtube.com/shorts/rsp8oAbzG4E) |
+| 31.5 | 63,340 | The Question | [Is this the end for her taco truck dream? 🌮 #shorts #businessfail #texas](https://youtube.com/shorts/SYS6dAh216g) |
+| 21.6 | 106,917 | Unclassified | [₹100 of Petrol Sold, Only ₹3 for the Owner? The Real Petrol Pump Business ⛽ #shorts](https://youtube.com/shorts/GAKo9GO0QH8) |
+| 13.7 | 426,770 | The Comparison | [💎 Rich Kid Vs. Poor Dad: Who Was Really in the Wrong? 🍞 #garrysmod #sadstory #shorts #story](https://youtube.com/shorts/RsulrfIJ--0) |
+| 11.7 | 54,748 | Unclassified | [Free Shopping With My Credit Card 💳 #shorts #ytshorts](https://youtube.com/shorts/qJoRxmcBf9A) |
 
-Top hashtags: #shorts #personalfinance #sidehustle #smallbusiness #funnymoments #relatable #savingmoney #comedy #investing #motivation #business #zunizuni #funny #budgeting #moneytips
+Top hashtags: #shorts #youtubeshorts #funny #creditcard #money #comedy #richvspoor #viralshorts #shortsfeed #businesscasestudy #facts #gaming #roblox #bacon #trending
