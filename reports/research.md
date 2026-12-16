@@ -1,23 +1,23 @@
-# Market research (2026-12-15 07:58 UTC)
+# Market research (2026-12-16 06:57 UTC)
 
-Searched: rich vs poor, credit card, credit card debt, saving money, business facts
+Searched: 401k, insurance, compound interest, inflation, personal finance
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 634.1 | 830,636 | Unclassified | [Senior Citizen Savings Scheme 21 Lacs Deposit Calculation 🌎#money #investment](https://youtube.com/shorts/9zQUhUdvsyQ) |
-| 298.4 | 1,476,905 | Unclassified | [Unlimited Chicken Thali Business: The Owner's Real Math 💰 #shorts](https://youtube.com/shorts/mjNO8_HgPP4) |
-| 242.2 | 1,457,775 | Unclassified | [They Laughed at Poor Bacon… Then He Built a HOT DOG EMPIRE! 😱🌭 #roblox  #shorts](https://youtube.com/shorts/rfDQY7pdURk) |
-| 124.5 | 124,529 | Unclassified | [Imagine Being Turned Into THIS Just To Save Money... #shorts #scifi #comedy](https://youtube.com/shorts/sz8b7MJCWoo) |
-| 111.3 | 212,508 | Unclassified | [Train Sarkar Ki, Par ₹1,393 Cr IRCTC Kaise Kamati Hai? / #shorts #shortsfeed #irctc #railway](https://youtube.com/shorts/OkOxqNrR6bM) |
-| 100.2 | 297,643 | The Mistake | [Stop Chasing a Job and Start Building Your Own Income #shorts](https://youtube.com/shorts/Fyq_czj564c) |
-| 89.1 | 536,460 | Unclassified | [They Laughed at Poor Bacon… Then He Saved a Millionaire’s Plane! 😱✈️ #roblox  #shorts](https://youtube.com/shorts/0iottxxoHNc) |
-| 79.3 | 169,726 | Unclassified | [This Piggy Bank Makes Saving Money Addictive #shorts](https://youtube.com/shorts/d8uv8FnuGCQ) |
-| 60.9 | 95,015 | The Question | [Why the SIM Card Is Disappearing #Shorts](https://youtube.com/shorts/RPeHLS-KlG4) |
-| 41.9 | 41,881 | Unclassified | [I Rewrote My Bank's Contract 💳 #shorts #story #fineprint](https://youtube.com/shorts/02Hif_i-DXk) |
-| 35.5 | 119,423 | Unclassified | [Miththu Saves Money to Buy a Winter Hat! 🦜🧢❤️ / Grandma & Parrot #shorts #WinterFun #YouTubeShorts](https://youtube.com/shorts/rsp8oAbzG4E) |
-| 31.5 | 63,340 | The Question | [Is this the end for her taco truck dream? 🌮 #shorts #businessfail #texas](https://youtube.com/shorts/SYS6dAh216g) |
-| 21.6 | 106,917 | Unclassified | [₹100 of Petrol Sold, Only ₹3 for the Owner? The Real Petrol Pump Business ⛽ #shorts](https://youtube.com/shorts/GAKo9GO0QH8) |
-| 13.7 | 426,770 | The Comparison | [💎 Rich Kid Vs. Poor Dad: Who Was Really in the Wrong? 🍞 #garrysmod #sadstory #shorts #story](https://youtube.com/shorts/RsulrfIJ--0) |
-| 11.7 | 54,748 | Unclassified | [Free Shopping With My Credit Card 💳 #shorts #ytshorts](https://youtube.com/shorts/qJoRxmcBf9A) |
+| 239.8 | 1,851,589 | Unclassified | [Ranking Insurance Scammers Who Got Instant Karma 😳 #dashcam #instantkarma](https://youtube.com/shorts/9_4DR-02uBM) |
+| 194.0 | 193,951 | The Impossible Claim | [Never tell them what you made before #shorts](https://youtube.com/shorts/H_-UkISWmpw) |
+| 98.4 | 98,433 | The Question | [Why Warren Buffett's 3rd Partner Disappeared Forever](https://youtube.com/shorts/xtSNTTacl5Y) |
+| 74.1 | 117,867 | The Comparison | [Biscuit Prices in 2016 vs 2026! 😱 #inflation #biscuit #shorts](https://youtube.com/shorts/pfAgso9_KPA) |
+| 47.3 | 47,323 | Unclassified | [Stretch Your Legs to Your Blanket 🛏️❄️ #shorts](https://youtube.com/shorts/5ymWV4k0pOo) |
+| 28.2 | 28,152 | Unclassified | [The Hardest Part of Getting Rich (It's Not Hard Work) 💰 #shorts #wealth #mindset #finance](https://youtube.com/shorts/rcycm64brAM) |
+| 26.3 | 26,331 | The Question | [How to Wipe Out Hospital Bills Legally (IRS Section 501(r) Charity Care) / The Marcus Global](https://youtube.com/shorts/RBluPu8k1GI) |
+| 19.2 | 158,555 | Unclassified | [Free debit card accidental insurance #shorts #viral #facts #kannada #news #trending #debitcard](https://youtube.com/shorts/Z-HXdbiNRjI) |
+| 19.2 | 56,637 | The Question | [When You Have Serious Life Insurance to Risk 💀🏍️ #shorts](https://youtube.com/shorts/5Jm4XSyk4WI) |
+| 7.7 | 568,451 | Unclassified | [He Tried to End His Life for Insurance Money and Woke Up Back at 18 #shorts #movie](https://youtube.com/shorts/zBIKPdvVG2c) |
+| 5.2 | 26,874 | Unclassified | [Fiona Cauley On Her Health Insurance](https://youtube.com/shorts/j0Vc6HgV1Q8) |
+| 4.1 | 32,510 | Unclassified | [Shaq's Brutal Money Rule for His Kids](https://youtube.com/shorts/Wc2OKERvBdQ) |
+| 3.2 | 66,085 | The Question | [How Many Bank Accounts Should a Couple Have? / Salary Split Plan 💑](https://youtube.com/shorts/uTGHxFnxlFY) |
+| 2.5 | 98,679 | Unclassified | [The Cost of Chemo Pills After Insurance 💀💊](https://youtube.com/shorts/tu0x6Ae-xoI) |
+| 2.3 | 214,834 | Unclassified | [🚨 Gold Loan Auction Alert! Banks Selling Pledged Gold? / LTV Rules Explained #GoldLoan #Shorts](https://youtube.com/shorts/nXNO-WtPNkA) |
 
-Top hashtags: #shorts #youtubeshorts #funny #creditcard #money #comedy #richvspoor #viralshorts #shortsfeed #businesscasestudy #facts #gaming #roblox #bacon #trending
+Top hashtags: #shorts #personalfinance #viral #moneytips #inflation #wealthbuilding #finance #funny #memes #healthcare #financialliteracy #stockmarket #investing #moneymanagement #scammer
