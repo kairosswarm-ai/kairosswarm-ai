@@ -1,23 +1,23 @@
-# Market research (2026-12-16 06:57 UTC)
+# Market research (2026-12-17 06:58 UTC)
 
-Searched: 401k, insurance, compound interest, inflation, personal finance
+Searched: compound interest, how companies make money, insurance, business facts, side hustle
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 239.8 | 1,851,589 | Unclassified | [Ranking Insurance Scammers Who Got Instant Karma 😳 #dashcam #instantkarma](https://youtube.com/shorts/9_4DR-02uBM) |
-| 194.0 | 193,951 | The Impossible Claim | [Never tell them what you made before #shorts](https://youtube.com/shorts/H_-UkISWmpw) |
-| 98.4 | 98,433 | The Question | [Why Warren Buffett's 3rd Partner Disappeared Forever](https://youtube.com/shorts/xtSNTTacl5Y) |
-| 74.1 | 117,867 | The Comparison | [Biscuit Prices in 2016 vs 2026! 😱 #inflation #biscuit #shorts](https://youtube.com/shorts/pfAgso9_KPA) |
-| 47.3 | 47,323 | Unclassified | [Stretch Your Legs to Your Blanket 🛏️❄️ #shorts](https://youtube.com/shorts/5ymWV4k0pOo) |
-| 28.2 | 28,152 | Unclassified | [The Hardest Part of Getting Rich (It's Not Hard Work) 💰 #shorts #wealth #mindset #finance](https://youtube.com/shorts/rcycm64brAM) |
-| 26.3 | 26,331 | The Question | [How to Wipe Out Hospital Bills Legally (IRS Section 501(r) Charity Care) / The Marcus Global](https://youtube.com/shorts/RBluPu8k1GI) |
-| 19.2 | 158,555 | Unclassified | [Free debit card accidental insurance #shorts #viral #facts #kannada #news #trending #debitcard](https://youtube.com/shorts/Z-HXdbiNRjI) |
-| 19.2 | 56,637 | The Question | [When You Have Serious Life Insurance to Risk 💀🏍️ #shorts](https://youtube.com/shorts/5Jm4XSyk4WI) |
-| 7.7 | 568,451 | Unclassified | [He Tried to End His Life for Insurance Money and Woke Up Back at 18 #shorts #movie](https://youtube.com/shorts/zBIKPdvVG2c) |
-| 5.2 | 26,874 | Unclassified | [Fiona Cauley On Her Health Insurance](https://youtube.com/shorts/j0Vc6HgV1Q8) |
-| 4.1 | 32,510 | Unclassified | [Shaq's Brutal Money Rule for His Kids](https://youtube.com/shorts/Wc2OKERvBdQ) |
-| 3.2 | 66,085 | The Question | [How Many Bank Accounts Should a Couple Have? / Salary Split Plan 💑](https://youtube.com/shorts/uTGHxFnxlFY) |
-| 2.5 | 98,679 | Unclassified | [The Cost of Chemo Pills After Insurance 💀💊](https://youtube.com/shorts/tu0x6Ae-xoI) |
-| 2.3 | 214,834 | Unclassified | [🚨 Gold Loan Auction Alert! Banks Selling Pledged Gold? / LTV Rules Explained #GoldLoan #Shorts](https://youtube.com/shorts/nXNO-WtPNkA) |
+| 324.7 | 3,065,085 | Unclassified | [Ranking Insurance Scammers Who Got Instant Karma 😳 #dashcam #instantkarma](https://youtube.com/shorts/9_4DR-02uBM) |
+| 249.9 | 532,262 | The Question | [How You Started a Business Cleaning Oil Stains Off Driveways](https://youtube.com/shorts/QSQZYl4DtS0) |
+| 212.8 | 436,238 | Unclassified | [Buffet ki loot 🍛🍛 #shorts #business #animation](https://youtube.com/shorts/6LwNWc7jr7Q) |
+| 90.7 | 314,571 | The Question | [When You Have Serious Life Insurance to Risk 💀🏍️ #shorts](https://youtube.com/shorts/5Jm4XSyk4WI) |
+| 71.9 | 654,705 | Unclassified | [Turning Rocks Into Luxury Products! #usashorts #stoneart #creativebusiness #shorts](https://youtube.com/shorts/o2GaP9kMy_Q) |
+| 59.9 | 127,648 | The Question | [How You Started a Mowing Business With One Overgrown Yard](https://youtube.com/shorts/WdO2GwiOB7M) |
+| 39.9 | 211,371 | Unclassified | [Har dukandar Ki kahani 🤣 #business #funny #comedy #shorts](https://youtube.com/shorts/-mPhm7q68xI) |
+| 30.5 | 64,963 | The Question | [How You Started a Scrap Business With One Trampoline](https://youtube.com/shorts/bLlsSpnYvyw) |
+| 28.1 | 28,057 | The Question | [How Dollar Stores Make Money Selling Everything for $1](https://youtube.com/shorts/6q7dXQIL1MM) |
+| 27.9 | 27,927 | Unclassified | [Sometimes free things costs you More 💸#shorts #success #motivation #discipline #viral #trending](https://youtube.com/shorts/6fe87YV11tA) |
+| 20.3 | 170,627 | Unclassified | [Free debit card accidental insurance #shorts #viral #facts #kannada #news #trending #debitcard](https://youtube.com/shorts/Z-HXdbiNRjI) |
+| 19.4 | 112,373 | Unclassified | [Poultry Farm Business: Big Income or Big Loss? (Full Breakdown) #shorts](https://youtube.com/shorts/gjSVRd6AFNw) |
+| 19.0 | 49,051 | The Question | [Why I stopped charging by the hour ⏳😎 #shorts #trades #sidehustle](https://youtube.com/shorts/zgHpaKZH8tU) |
+| 14.4 | 30,748 | The Question | [How You Started a Flipping Business With One Abandoned Boat](https://youtube.com/shorts/CCIot12MjXs) |
+| 8.2 | 579,940 | Unclassified | [Mark Zuckerberg Exposes Apple #motivation #inspiration #mindset #billionaire #facts #shorts](https://youtube.com/shorts/NxWxD7FJqzE) |
 
-Top hashtags: #shorts #personalfinance #viral #moneytips #inflation #wealthbuilding #finance #funny #memes #healthcare #financialliteracy #stockmarket #investing #moneymanagement #scammer
+Top hashtags: #shorts #business #sidehustle #viral #facts #trending #smallbusiness #financialliteracy #moneytips #motivation #youtubeshorts #funny #compoundinterest #howbusinessesmakemoney #businessexplained
