@@ -1,23 +1,23 @@
-# Market research (2026-12-17 06:58 UTC)
+# Market research (2026-12-18 06:59 UTC)
 
-Searched: compound interest, how companies make money, insurance, business facts, side hustle
+Searched: insurance, saving money, credit card, how companies make money, budgeting
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 324.7 | 3,065,085 | Unclassified | [Ranking Insurance Scammers Who Got Instant Karma 😳 #dashcam #instantkarma](https://youtube.com/shorts/9_4DR-02uBM) |
-| 249.9 | 532,262 | The Question | [How You Started a Business Cleaning Oil Stains Off Driveways](https://youtube.com/shorts/QSQZYl4DtS0) |
-| 212.8 | 436,238 | Unclassified | [Buffet ki loot 🍛🍛 #shorts #business #animation](https://youtube.com/shorts/6LwNWc7jr7Q) |
-| 90.7 | 314,571 | The Question | [When You Have Serious Life Insurance to Risk 💀🏍️ #shorts](https://youtube.com/shorts/5Jm4XSyk4WI) |
-| 71.9 | 654,705 | Unclassified | [Turning Rocks Into Luxury Products! #usashorts #stoneart #creativebusiness #shorts](https://youtube.com/shorts/o2GaP9kMy_Q) |
-| 59.9 | 127,648 | The Question | [How You Started a Mowing Business With One Overgrown Yard](https://youtube.com/shorts/WdO2GwiOB7M) |
-| 39.9 | 211,371 | Unclassified | [Har dukandar Ki kahani 🤣 #business #funny #comedy #shorts](https://youtube.com/shorts/-mPhm7q68xI) |
-| 30.5 | 64,963 | The Question | [How You Started a Scrap Business With One Trampoline](https://youtube.com/shorts/bLlsSpnYvyw) |
-| 28.1 | 28,057 | The Question | [How Dollar Stores Make Money Selling Everything for $1](https://youtube.com/shorts/6q7dXQIL1MM) |
-| 27.9 | 27,927 | Unclassified | [Sometimes free things costs you More 💸#shorts #success #motivation #discipline #viral #trending](https://youtube.com/shorts/6fe87YV11tA) |
-| 20.3 | 170,627 | Unclassified | [Free debit card accidental insurance #shorts #viral #facts #kannada #news #trending #debitcard](https://youtube.com/shorts/Z-HXdbiNRjI) |
-| 19.4 | 112,373 | Unclassified | [Poultry Farm Business: Big Income or Big Loss? (Full Breakdown) #shorts](https://youtube.com/shorts/gjSVRd6AFNw) |
-| 19.0 | 49,051 | The Question | [Why I stopped charging by the hour ⏳😎 #shorts #trades #sidehustle](https://youtube.com/shorts/zgHpaKZH8tU) |
-| 14.4 | 30,748 | The Question | [How You Started a Flipping Business With One Abandoned Boat](https://youtube.com/shorts/CCIot12MjXs) |
-| 8.2 | 579,940 | Unclassified | [Mark Zuckerberg Exposes Apple #motivation #inspiration #mindset #billionaire #facts #shorts](https://youtube.com/shorts/NxWxD7FJqzE) |
+| 391.4 | 4,266,663 | Unclassified | [Ranking Insurance Scammers Who Got Instant Karma 😳 #dashcam #instantkarma](https://youtube.com/shorts/9_4DR-02uBM) |
+| 189.2 | 758,654 | The Question | [When You Have Serious Life Insurance to Risk 💀🏍️ #shorts](https://youtube.com/shorts/5Jm4XSyk4WI) |
+| 132.4 | 292,612 | Unclassified | [This Piggy Bank Makes Saving Money Addictive #shorts](https://youtube.com/shorts/d8uv8FnuGCQ) |
+| 91.8 | 147,740 | Unclassified | [guess SS's budgets for this #influencer #hijab #shorts](https://youtube.com/shorts/iiu7oH34NuM) |
+| 89.9 | 89,940 | The Statistic | [Papa Ki "Simple" Shaadi 😂 Budget 419%! #shorts](https://youtube.com/shorts/aTzUZ2bt_f8) |
+| 72.1 | 96,679 | Unclassified | [electronics engineering trying to save money 😂 !](https://youtube.com/shorts/b14cXbuD-V8) |
+| 45.9 | 110,175 | Unclassified | [This Piggy Bank Makes Saving Money Fun!](https://youtube.com/shorts/E6LZppMFnWM) |
+| 30.6 | 121,370 | Unclassified | [Miththu Saves Money to Buy a Winter Hat! 🦜🧢❤️ / Grandma & Parrot #shorts #WinterFun #YouTubeShorts](https://youtube.com/shorts/rsp8oAbzG4E) |
+| 28.1 | 28,084 | The Question | [How Dollar Stores Make Money Selling Everything for $1](https://youtube.com/shorts/6q7dXQIL1MM) |
+| 27.2 | 27,168 | The Statistic | [Her red flag is $45,000 on a credit card 💀 #shorts](https://youtube.com/shorts/MkRSGa9iUW8) |
+| 25.4 | 25,367 | Unclassified | [Bro Destroyed His Credit Card for THIS 💀](https://youtube.com/shorts/AeaZADIvkC4) |
+| 21.5 | 183,441 | Unclassified | [Free debit card accidental insurance #shorts #viral #facts #kannada #news #trending #debitcard](https://youtube.com/shorts/Z-HXdbiNRjI) |
+| 20.4 | 82,367 | Unclassified | [Day 1 of saving money lasted 2 days 💀](https://youtube.com/shorts/J_pzRnhAtMg) |
+| 18.6 | 114,551 | Unclassified | [Poultry Farm Business: Big Income or Big Loss? (Full Breakdown) #shorts](https://youtube.com/shorts/gjSVRd6AFNw) |
+| 13.3 | 47,200 | Unclassified | [ATM card pe ₹5 lakh ka insurance? Card mat kaatiye! #shorts](https://youtube.com/shorts/WJiHl9k1D2A) |
 
-Top hashtags: #shorts #business #sidehustle #viral #facts #trending #smallbusiness #financialliteracy #moneytips #motivation #youtubeshorts #funny #compoundinterest #howbusinessesmakemoney #businessexplained
+Top hashtags: #shorts #funny #comedy #viralshorts #viral #money #usa #memes #trending #fyp #savingmoney #shortvideo #youtubeshorts #shortsfeed #ytshorts
