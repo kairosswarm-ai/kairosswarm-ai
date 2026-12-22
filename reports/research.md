@@ -1,23 +1,23 @@
-# Market research (2026-12-21 07:24 UTC)
+# Market research (2026-12-22 07:04 UTC)
 
-Searched: taxes, credit card debt, billionaire, 401k, mortgage
+Searched: roth ira, budgeting, personal finance, credit card, 401k
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 108.7 | 296,632 | Unclassified | [Luxury cars#luxury #supercars #billionaire #shorts #shortvideo #viralvideo #viral](https://youtube.com/shorts/Hdhs8xCw5aA) |
-| 105.8 | 182,046 | Unclassified | [Paise Ki Asliyat Janni Hai? Ise Padho! 💸 #shorts #viral](https://youtube.com/shorts/LUFV81vD1AE) |
-| 103.9 | 103,884 | The Statistic | [₹50,000 Crore Tax! 😱 India's Biggest Business Reality 💯🔥#motivation #trending #viralshorts #shorts](https://youtube.com/shorts/5V5j-mD-R3k) |
-| 36.4 | 36,360 | Unclassified | [Rings the front doorbell like he owns the mortgage 🔔😂 #shorts](https://youtube.com/shorts/hi0BcUnwZiE) |
-| 33.2 | 92,031 | Unclassified | [No Retirement Money for Her Mortgage 🍑#shorts #jokes #funny #comedy #reels #relatable](https://youtube.com/shorts/N_fCs3FkxF8) |
-| 31.1 | 31,058 | The Impossible Claim | [My Brother Charged Me Rent For A Mortgage That Never Existed...](https://youtube.com/shorts/ZJmBA2KBpEo) |
-| 17.6 | 399,011 | Unclassified | [From Poor Golf Caddy to Billionaire Queen! ⛳🔥 #Shorts #ViralStory #SuccessStory #Drama](https://youtube.com/shorts/OGiZnWequkI) |
-| 16.3 | 955,262 | Someone Else's Result | [Jason Investigates How Yugi Spent 60K In A Month On His Credit Card😲😭](https://youtube.com/shorts/1Exf5RGhLfg) |
-| 10.6 | 1,349,298 | Unclassified | [Richest Country in the World 🌍 #rich #money #facts #shorts #billionaire](https://youtube.com/shorts/Q_e7RwCreKs) |
-| 7.7 | 53,064 | Unclassified | [Own an LLC? Don’t Miss These 5 Legal Tax Write-Offs 💰 #shorts](https://youtube.com/shorts/nER2fU6pw_k) |
-| 3.9 | 169,997 | Unclassified | [Power of money#mindset #succss #fact #viral #psychology #trending #shorts #luxurylife](https://youtube.com/shorts/y88BJWskWYE) |
-| 3.6 | 1,313,800 | Unclassified | [Time For Parking Paper Tax #trending #funny #shorts #comedy #subscribe #foryou](https://youtube.com/shorts/DE0A5M6gCLE) |
-| 2.6 | 128,879 | Unclassified | [Insulted for Being Poor, Her Husband Was a Billionaire!😲 #shorts #kdrama #tiktok](https://youtube.com/shorts/V1C94ryLals) |
-| 2.4 | 80,288 | The Comparison | [“Security Comes From Allah” vs “Tie Your Camel” / Renting vs Mortgage #shorts](https://youtube.com/shorts/s7T6wqnVO-w) |
-| 2.1 | 72,659 | Unclassified | [$300 a Month to a $1.8M Tax-Free Retirement #shorts](https://youtube.com/shorts/wXDaVZMm05E) |
+| 99.2 | 166,629 | Unclassified | [#gujaratimotivation #gujaratifacts#gujarati #knowledge #viral #shorts #viralshorts #gujaratifacts](https://youtube.com/shorts/LjN5eJiFwho) |
+| 85.0 | 551,834 | Unclassified | [Not Everyone Can Afford Sheru Bhai’s Card! 💀👑 #shorts #youtubeshorts #sherubhaiai](https://youtube.com/shorts/8k11wGIE4rY) |
+| 83.4 | 2,350,935 | The List | [10 Alag Alag Budgets Ke Liye 10 Perfect Foods 😋 #shorts](https://youtube.com/shorts/qzaJ21eexxg) |
+| 38.1 | 38,121 | Unclassified | [$59 a Day to Raise a Kid #shorts](https://youtube.com/shorts/Cmgot_76UF0) |
+| 35.8 | 47,994 | Unclassified | [Big Budget Films Have Postponed ⌛](https://youtube.com/shorts/abBCkoc5HUE) |
+| 32.2 | 32,240 | Unclassified | [I STOLE MOMMY'S CREDIT CARD! 😭💳! #shorts #fyp](https://youtube.com/shorts/bCBcEZBFH04) |
+| 29.2 | 379,015 | The Comparison | [Avengers All Movies Budget vs Collection 💰 #Avengers #Shorts #doomsday](https://youtube.com/shorts/0bVL_5EuVkA) |
+| 29.1 | 37,240 | Unclassified | [​My favored twin sister grabbed our dad’s credit card and dropped twenty grand....#shorts #reedit](https://youtube.com/shorts/xm2M02vrLPE) |
+| 28.5 | 92,702 | Unclassified | [Bank Insurance Mis-Selling Exposed! FD Ke Naam Par Insurance Policy? #shorts](https://youtube.com/shorts/ftK75jQmj2s) |
+| 24.3 | 24,305 | Unclassified | [He Turned His Credit Card Into a Genius Invention 🤯](https://youtube.com/shorts/TeQfeSHh_Bk) |
+| 19.3 | 97,854 | Unclassified | [The Carpenter's $3 Million Secret #shorts](https://youtube.com/shorts/I8W0RZ0412A) |
+| 11.8 | 33,133 | Unclassified | [Swiping A Credit Card In Trevi Fountain?! 💳⛲#shorts #shortvideo #usa](https://youtube.com/shorts/8c46fCI3VmE) |
+| 11.5 | 21,150 | The Statistic | [Tollywood Budgets 50% Cut Cheyala?! 😳 Kiran Abbavaram Reveals Why! #Shorts #moviestaluka #thyview](https://youtube.com/shorts/zDurANiACKs) |
+| 11.5 | 108,230 | The Impossible Claim | [Never Talk Money on a Date 🧠 #DatingAdvice #BroCode #Shorts](https://youtube.com/shorts/OqH-IX9qKRM) |
+| 10.0 | 35,947 | The Question | [You Used My Credit Card Without Asking Me?](https://youtube.com/shorts/tcbewhzjpgs) |
 
-Top hashtags: #shorts #trending #viralshorts #viral #funny #billionaire #comedy #youtubeshorts #india #motivation #tiktok #chinesedrama #storytime #subscribe #foryou
+Top hashtags: #shorts #viralshorts #trending #viral #motivation #youtubeshorts #money #personalfinance #funny #mindset #truestory #inspiration #usa #shortvideo #success
