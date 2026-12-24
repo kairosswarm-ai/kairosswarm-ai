@@ -1,23 +1,23 @@
-# Market research (2026-12-23 13:37 UTC)
+# Market research (2026-12-24 13:43 UTC)
 
-Searched: mortgage, how companies make money, credit card, roth ira, car loan
+Searched: budgeting, 401k, inflation, car loan, money tips
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 43.0 | 120,386 | Unclassified | [No Retirement Money for Her Mortgage 🍑#shorts #jokes #funny #comedy #reels #relatable](https://youtube.com/shorts/N_fCs3FkxF8) |
-| 34.3 | 34,260 | The Impossible Claim | [My Brother Charged Me Rent For A Mortgage That Never Existed...](https://youtube.com/shorts/ZJmBA2KBpEo) |
-| 32.2 | 32,237 | Unclassified | [I STOLE MOMMY'S CREDIT CARD! 😭💳! #shorts #fyp](https://youtube.com/shorts/bCBcEZBFH04) |
-| 29.8 | 29,828 | The Stack | [Never Buy Your First Home Together. Do This Instead #Shorts](https://youtube.com/shorts/wbbPBkysZr8) |
-| 24.3 | 24,333 | Unclassified | [He Turned His Credit Card Into a Genius Invention 🤯](https://youtube.com/shorts/TeQfeSHh_Bk) |
-| 20.2 | 48,070 | Unclassified | [He Refused His Mortgage Share #funny​ #comedy​ #jokes​ #fyp​ #shorts​ #short​ #memes​ #reels​](https://youtube.com/shorts/W1AOGL4HZCM) |
-| 6.7 | 193,603 | Unclassified | [He paid the mortgage but they threw him on the couch in his own house. Then he took his keys back.](https://youtube.com/shorts/ZYqNi6mh-aY) |
-| 6.7 | 31,010 | Unclassified | [From Parking Boats to Making $250K. #business #motivation #sales #shorts #entrepreneur](https://youtube.com/shorts/UlZiqspASQA) |
-| 6.2 | 28,509 | Unclassified | [No Vacation Until You Make It. #business #motivation #sales #success #shorts #entrepreneur](https://youtube.com/shorts/ngHU9RW_j3M) |
-| 4.0 | 27,520 | The Question | [Why Tourists Are Swiping Credit Cards In This Fountain?! 💳😳 #shorts](https://youtube.com/shorts/hWvRMIq2Zn8) |
-| 3.9 | 30,463 | Unclassified | [Transforming Credit Card Into Ring! 🤯 #shorts](https://youtube.com/shorts/9qWN-V55hiA) |
-| 2.4 | 54,930 | Unclassified | [Donna Creech's 1964 Pontiac Seized For Her Brother's Old Loan #shorts #pontiac](https://youtube.com/shorts/IED8OZN9E0Y) |
-| 2.4 | 212,255 | Unclassified | [An Unlimited Credit Card Changed George's Mind! 💳😂💰 #Shorts #Comedy #Funny #Family](https://youtube.com/shorts/_LZ-3ETEigM) |
-| 2.4 | 48,506 | Unclassified | [He Rewrote His Credit Card Contract And Won Big](https://youtube.com/shorts/2gJfiBoo1x8) |
-| 2.2 | 33,776 | The Question | [When The Christmas Credit Card Bills Hit. 🎄](https://youtube.com/shorts/KBUvrXCe61Y) |
+| 155.3 | 155,326 | The Statistic | [How much money do you need to spend in a day to blow $10,000 in a year? 👀💸](https://youtube.com/shorts/2wYM-VyInJw) |
+| 54.6 | 54,586 | Unclassified | [La ville où on paie en wheeling 🏍️ Partie 2 : l'inflation #shorts](https://youtube.com/shorts/hp61jRIueGg) |
+| 36.4 | 502,991 | The Comparison | [Avengers All Movies Budget vs Collection 💰 #Avengers #Shorts #doomsday](https://youtube.com/shorts/0bVL_5EuVkA) |
+| 35.9 | 48,523 | Unclassified | [Big Budget Films Have Postponed ⌛](https://youtube.com/shorts/abBCkoc5HUE) |
+| 30.0 | 29,967 | Unclassified | [Everyone Got a Million Dollars. Then They Got Hungry.](https://youtube.com/shorts/3CqT9QwAQYo) |
+| 22.5 | 22,513 | The List | [10 Alag Alag Budgets Ke Liye 10 Perfect Foods 😋 #shorts #plsgoviral](https://youtube.com/shorts/z56TbLk_XQk) |
+| 20.7 | 29,366 | Unclassified | [This Man Saved Every Penny for 10 Years #shorts](https://youtube.com/shorts/tyN7Lq9yXms) |
+| 11.5 | 21,458 | The Statistic | [Tollywood Budgets 50% Cut Cheyala?! 😳 Kiran Abbavaram Reveals Why! #Shorts #moviestaluka #thyview](https://youtube.com/shorts/zDurANiACKs) |
+| 4.2 | 30,337 | Unclassified | [Help Messi or Ronaldo ? help money or knowlegde ?#ronaldo #funny #shorts #animation #messi](https://youtube.com/shorts/Dphe_4HHu1k) |
+| 1.6 | 20,208 | The Question | [Why Gold Prices Could Surge Over the Next Year #shorts](https://youtube.com/shorts/Z30-IdZISYU) |
+| 1.3 | 106,912 | Unclassified | [Day 6 / Giving things up showed me what really matters #Shorts](https://youtube.com/shorts/AbI-9YssdVw) |
+| 1.2 | 38,946 | Unclassified | [Mercedes-Benz S 680 Guard On-Road Price, Down Payment & EMI Breakdown #Shorts](https://youtube.com/shorts/YipVfXOUjTk) |
+| 0.8 | 26,548 | Unclassified | [He Dumped Me Over a $20K Car Loan! #funny #comedy #jokes #fyp #shorts #short #memes #reels #trending](https://youtube.com/shorts/aIV7b8jnmgM) |
+| 0.1 | 105,350 | Unclassified | [Doomsday Insane Hype 📈 Full Budget Already Recovered?! 🤑 #shorts](https://youtube.com/shorts/hXk61qAryG4) |
+| 0.0 | 29,686 | Unclassified | [Nepal on a Budget: Complete 4–5 Day Guide 🏔️ #shorts](https://youtube.com/shorts/wvW9U9ZMIUY) |
 
-Top hashtags: #shorts #fyp #usa #funny #trending #comedy #motivation #viral #youtubeshorts #reels #funnyshorts #memes #business #sales #success
+Top hashtags: #shorts #money #trending #relatable #youtubeshorts #inflation #funny #blackwidow #movieboxoffice #avengersallmovies #ageofultron #theavengers #boxofficereport #hollywoodboxoffice #avengersbudget
