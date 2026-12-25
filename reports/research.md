@@ -1,23 +1,23 @@
-# Market research (2026-12-24 13:43 UTC)
+# Market research (2026-12-25 13:34 UTC)
 
-Searched: budgeting, 401k, inflation, car loan, money tips
+Searched: compound interest, credit card, insurance, rich vs poor, car loan
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 155.3 | 155,326 | The Statistic | [How much money do you need to spend in a day to blow $10,000 in a year? 👀💸](https://youtube.com/shorts/2wYM-VyInJw) |
-| 54.6 | 54,586 | Unclassified | [La ville où on paie en wheeling 🏍️ Partie 2 : l'inflation #shorts](https://youtube.com/shorts/hp61jRIueGg) |
-| 36.4 | 502,991 | The Comparison | [Avengers All Movies Budget vs Collection 💰 #Avengers #Shorts #doomsday](https://youtube.com/shorts/0bVL_5EuVkA) |
-| 35.9 | 48,523 | Unclassified | [Big Budget Films Have Postponed ⌛](https://youtube.com/shorts/abBCkoc5HUE) |
-| 30.0 | 29,967 | Unclassified | [Everyone Got a Million Dollars. Then They Got Hungry.](https://youtube.com/shorts/3CqT9QwAQYo) |
-| 22.5 | 22,513 | The List | [10 Alag Alag Budgets Ke Liye 10 Perfect Foods 😋 #shorts #plsgoviral](https://youtube.com/shorts/z56TbLk_XQk) |
-| 20.7 | 29,366 | Unclassified | [This Man Saved Every Penny for 10 Years #shorts](https://youtube.com/shorts/tyN7Lq9yXms) |
-| 11.5 | 21,458 | The Statistic | [Tollywood Budgets 50% Cut Cheyala?! 😳 Kiran Abbavaram Reveals Why! #Shorts #moviestaluka #thyview](https://youtube.com/shorts/zDurANiACKs) |
-| 4.2 | 30,337 | Unclassified | [Help Messi or Ronaldo ? help money or knowlegde ?#ronaldo #funny #shorts #animation #messi](https://youtube.com/shorts/Dphe_4HHu1k) |
-| 1.6 | 20,208 | The Question | [Why Gold Prices Could Surge Over the Next Year #shorts](https://youtube.com/shorts/Z30-IdZISYU) |
-| 1.3 | 106,912 | Unclassified | [Day 6 / Giving things up showed me what really matters #Shorts](https://youtube.com/shorts/AbI-9YssdVw) |
-| 1.2 | 38,946 | Unclassified | [Mercedes-Benz S 680 Guard On-Road Price, Down Payment & EMI Breakdown #Shorts](https://youtube.com/shorts/YipVfXOUjTk) |
-| 0.8 | 26,548 | Unclassified | [He Dumped Me Over a $20K Car Loan! #funny #comedy #jokes #fyp #shorts #short #memes #reels #trending](https://youtube.com/shorts/aIV7b8jnmgM) |
-| 0.1 | 105,350 | Unclassified | [Doomsday Insane Hype 📈 Full Budget Already Recovered?! 🤑 #shorts](https://youtube.com/shorts/hXk61qAryG4) |
-| 0.0 | 29,686 | Unclassified | [Nepal on a Budget: Complete 4–5 Day Guide 🏔️ #shorts](https://youtube.com/shorts/wvW9U9ZMIUY) |
+| 1123.7 | 1,236,047 | The Comparison | [Sonic & Amy Rich vs Poor 👑💔 / Paper Sticker ASMR #sonic #richvspoor #stickerasmr #shorts](https://youtube.com/shorts/GyDSkQNYYB8) |
+| 580.1 | 922,354 | Unclassified | [Boy Exposed Bride’s Fake Pregnancy at Her Wedding! #FamilyDrama #Shorts #PlotTwist](https://youtube.com/shorts/1FVT_-wSOYE) |
+| 259.2 | 259,177 | Unclassified | [🤑#mindset #viral #motivation #moneygain #power #moneypower #finance #compounding #viral #shorts](https://youtube.com/shorts/7mjiu5FrEkQ) |
+| 238.8 | 991,092 | The Comparison | [Rich vs Middle Class vs Poor: Who Shows Up at the End #relatable #comedy #rich #fyp #memes](https://youtube.com/shorts/6i4JGvkoDAE) |
+| 112.0 | 1,467,461 | The Comparison | [Rich vs Middle vs Poor: The Ending Hits Hard#shorts #richvspoor #mindset #life #money #reality](https://youtube.com/shorts/Iu0gPwU817A) |
+| 101.2 | 101,216 | Unclassified | [🤑#mindset #viral #motivation #moneygain #power #moneypower #finance #compounding #viral #shorts](https://youtube.com/shorts/A_duRhdSOu4) |
+| 48.6 | 201,702 | Unclassified | [Want to Be Rich? Talk to the Floor Above You #shorts #richvspoor #lief #mindset #money #reality](https://youtube.com/shorts/D8z2TfBmNWw) |
+| 47.6 | 173,902 | Unclassified | [Bank Insurance Mis-Selling Exposed! FD Ke Naam Par Insurance Policy? #shorts](https://youtube.com/shorts/ftK75jQmj2s) |
+| 47.3 | 361,475 | The Comparison | [Poor Lion Friend vs Rich Lion 🦁 Bugatti Auction Twist! / Free Fire Story #shorts](https://youtube.com/shorts/T5DW8Gqz6iw) |
+| 45.0 | 244,983 | The Comparison | [Born Rich vs Born Poor… Who Ends Up Rich? 👑](https://youtube.com/shorts/200BWCTrGgQ) |
+| 41.3 | 41,295 | Unclassified | [The Pig Tower Insurance Claim: What Caused The Damage? #angrybirds #shorts #animation #piggies](https://youtube.com/shorts/to0YtJv5o90) |
+| 39.0 | 39,046 | Unclassified | [🤑#mindset #viral #motivation #moneygain #power #moneypower #finance #compounding #viral #shorts](https://youtube.com/shorts/LWrDnv4E4Ek) |
+| 32.3 | 32,266 | Unclassified | [I STOLE MOMMY'S CREDIT CARD! 😭💳! #shorts #fyp](https://youtube.com/shorts/bCBcEZBFH04) |
+| 30.1 | 159,596 | Unclassified | [Mom Died. Don't Pay Her Credit Card Yet.](https://youtube.com/shorts/VpzCVRjDBts) |
+| 26.8 | 26,805 | Unclassified | ["DO YOU HAVE INSURANCE?" / Road House / ODIUM (slowed) #edit #shorts #film](https://youtube.com/shorts/79PF5Tnfyfc) |
 
-Top hashtags: #shorts #money #trending #relatable #youtubeshorts #inflation #funny #blackwidow #movieboxoffice #avengersallmovies #ageofultron #theavengers #boxofficereport #hollywoodboxoffice #avengersbudget
+Top hashtags: #shorts #richvspoor #mindset #motivation #trending #viral #funny #money #shortvideo #youtubeshorts #viralshorts #comedy #animation #navgyanacademy #financialeducation

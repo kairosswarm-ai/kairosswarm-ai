@@ -1,4 +1,4 @@
-# Last run (2026-12-24 13:43 UTC)
+# Last run (2026-12-25 13:35 UTC)
 
 ## Setup check
 - secret `OPENROUTER_API_KEY`: OK
@@ -17,9 +17,9 @@
 
 ## Own channel: 40 past Shorts checked, best so far 73 views
 
-## Market research: OK, 15 trending Shorts analysed (see reports/research.md)
+## Market research: OK, 20 trending Shorts analysed (see reports/research.md)
 
-## Short 1 (slot 09:00 ET = 2026-12-24T14:13:03Z)
+## Short 1 (slot 09:00 ET = 2026-12-25T14:04:40Z)
 - FAILED: 402 Client Error: Payment Required for url: https://openrouter.ai/api/v1/chat/completions
 ```
 Traceback (most recent call last):
@@ -43,7 +43,7 @@ requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https
 
 ```
 
-## Short 2 (slot 14:00 ET = 2026-12-24T19:00:00Z)
+## Short 2 (slot 14:00 ET = 2026-12-25T19:00:00Z)
 - FAILED: 402 Client Error: Payment Required for url: https://openrouter.ai/api/v1/chat/completions
 ```
 Traceback (most recent call last):
@@ -67,7 +67,7 @@ requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https
 
 ```
 
-## Short 3 (slot 18:00 ET = 2026-12-24T23:00:00Z)
+## Short 3 (slot 18:00 ET = 2026-12-25T23:00:00Z)
 - FAILED: 402 Client Error: Payment Required for url: https://openrouter.ai/api/v1/chat/completions
 ```
 Traceback (most recent call last):
