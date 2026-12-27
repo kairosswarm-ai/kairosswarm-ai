@@ -1,23 +1,23 @@
-# Market research (2026-12-26 12:52 UTC)
+# Market research (2026-12-27 13:02 UTC)
 
-Searched: side hustle, budgeting, business facts, student loans, credit card
+Searched: credit card, personal finance, budgeting, car loan, inflation
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 1036.5 | 1,077,940 | The Statistic | [🌟15,000 ka Khali khet aur.... mela me sabse ameer? #shorts #business #kahani](https://youtube.com/shorts/peM-pA7lM-w) |
-| 277.6 | 277,638 | Unclassified | [$180K in Student Debt JUST to WORK at Dunkin'? 😭 #shorts](https://youtube.com/shorts/SxcjbdoTtF4) |
-| 215.9 | 1,202,724 | Unclassified | [Edible Cup business idea](https://youtube.com/shorts/8oBUSQO6Lks) |
-| 130.9 | 130,948 | Unclassified | [Who's Paying For His College? 💀 #shorts](https://youtube.com/shorts/TMLUWzNh6a4) |
-| 103.2 | 103,175 | The Question | [How to Start a Business With Little Money #shorts](https://youtube.com/shorts/1YGmbXjg8Kg) |
-| 88.8 | 1,349,985 | Unclassified | [Producer Bunny Vasu Complete Filmography / Budget, Worldwide Collection & Verdict/#shorts](https://youtube.com/shorts/k2Hc3G-4udo) |
-| 77.1 | 809,150 | Unclassified | [Doom WEDS Kinder 🙂 #shorts #business #marketing](https://youtube.com/shorts/TKovsWOIzSo) |
-| 57.4 | 57,385 | Unclassified | [He Turned Rust Grinding Into A Real Job #shorts](https://youtube.com/shorts/PQvpHOrK3Ss) |
-| 47.9 | 221,187 | Unclassified | [Start a business, bring your family to Madinah #Shorts](https://youtube.com/shorts/phin3HRdlAA) |
-| 32.3 | 82,448 | The Impossible Claim | [Never Live On One Income #Shorts](https://youtube.com/shorts/7eEL-2YxGz8) |
-| 32.3 | 32,282 | Unclassified | [I STOLE MOMMY'S CREDIT CARD! 😭💳! #shorts #fyp](https://youtube.com/shorts/bCBcEZBFH04) |
-| 31.6 | 172,296 | Unclassified | [Mom Died. Don't Pay Her Credit Card Yet.](https://youtube.com/shorts/VpzCVRjDBts) |
-| 30.9 | 30,949 | The Comparison | [Same Salary, Two Lives: Debt vs Financial Freedom](https://youtube.com/shorts/_wanJR6zJII) |
-| 28.5 | 28,483 | Unclassified | [She Turned a Fake Injury Into a School Side Hustle… Until She Got Caught #shorts #funny #viralvideo](https://youtube.com/shorts/aXnuIQeO2SQ) |
-| 28.1 | 28,132 | Unclassified | [$35/&1000 — We tried curb painting today #viral #shorts #fyp #sidehustle #teenagers](https://youtube.com/shorts/bFsNmTbPCfg) |
+| 190.0 | 190,037 | The Statistic | [2027 mein ₹66,795 bachana hai? Bas ye 1 trick 🤯 #finance #moneytips](https://youtube.com/shorts/bIv8unIum2w) |
+| 166.5 | 166,541 | The Statistic | [How much money do you need to spend in a day to blow $10,000 in a year? 👀💸](https://youtube.com/shorts/2wYM-VyInJw) |
+| 86.9 | 86,939 | Unclassified | [Day 130 / Discipline Over Motivation](https://youtube.com/shorts/ehnNoA7x6Uw) |
+| 84.0 | 84,042 | The Statistic | [She Paid $12,000 on a $5,000 Loan. She Still Owed $5,000. #Animation #Debt #ghibli](https://youtube.com/shorts/km9QJHOQWMk) |
+| 67.7 | 95,519 | The List | [5 Free Websites That Will Make You Smarter 🧠 #shorts](https://youtube.com/shorts/qA7Ou1gvFNA) |
+| 60.0 | 59,955 | Unclassified | [💰 Top 5 Dividend-Paying Stocks in India! Earn Passive Income? 📈 #Shorts](https://youtube.com/shorts/I60UFKqJWvk) |
+| 57.4 | 57,351 | Unclassified | [La ville où on paie en wheeling 🏍️ Partie 2 : l'inflation #shorts](https://youtube.com/shorts/hp61jRIueGg) |
+| 40.2 | 40,209 | Unclassified | [If i was 18 again!! #explore #shorts #youtubeshorts #fyp #viral](https://youtube.com/shorts/3mz0v-ryyio) |
+| 37.8 | 37,764 | Unclassified | [Sri Lanka 7 day Cost Breakdown 🤍 #shorts #srilanka #budgettravel ](https://youtube.com/shorts/MbLLjYq_NZQ) |
+| 34.7 | 193,415 | Unclassified | [Mom Died. Don't Pay Her Credit Card Yet.](https://youtube.com/shorts/VpzCVRjDBts) |
+| 33.6 | 33,589 | Unclassified | [“Nothing Is Biden's Fault?” 😳 Charlie Kirk On Inflation #Shorts](https://youtube.com/shorts/VMVodddWXHI) |
+| 31.0 | 31,048 | The Comparison | [Same Salary, Two Lives: Debt vs Financial Freedom](https://youtube.com/shorts/_wanJR6zJII) |
+| 30.9 | 30,851 | The List | [60 EMIs Just to Show Off 😭 #shorts](https://youtube.com/shorts/IStMpEQnTaY) |
+| 26.0 | 26,024 | Unclassified | [HR: Secret Santa Budget ₹1000 🎅 Employees: Balance ₹2.25](https://youtube.com/shorts/MxcC2ZWPLSE) |
+| 24.8 | 85,375 | The Impossible Claim | [Never Live On One Income #Shorts](https://youtube.com/shorts/7eEL-2YxGz8) |
 
-Top hashtags: #shorts #sidehustle #viral #funny #youtubeshorts #fyp #trending #entrepreneur #animation #motivation #businessideas #business #comedy #mindset #financialfreedom
+Top hashtags: #shorts #viral #funny #trending #animation #personalfinance #creditcard #fyp #viralshorts #motivation #finance #comedy #entertainment #memes #viralshort
