@@ -1,23 +1,23 @@
-# Market research (2026-12-28 16:24 UTC)
+# Market research (2026-12-29 14:55 UTC)
 
-Searched: budgeting, credit card debt, billionaire, side hustle, taxes
+Searched: side hustle, inflation, business facts, how companies make money, mortgage
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 240.0 | 240,048 | Unclassified | [Difference between billionaire and millionaire #shorts](https://youtube.com/shorts/8TGRugE_ug8) |
-| 177.4 | 177,379 | Unclassified | [POV: Your 2027 Billionaire Era 💎🛥️ #BillionaireLifestyle #Manifestation #Shorts](https://youtube.com/shorts/7JB6mqKhFec) |
-| 162.0 | 215,526 | Unclassified | [Gautam Adani's Wealth Habit🔥🤑 #billionaire #money #shorts](https://youtube.com/shorts/IoNDKabhCcY) |
-| 103.1 | 103,054 | Unclassified | [She Revealed Her Fiancé Was the CEO… Her Ex-Best Friend Was SHOCKED 💍 #shorts](https://youtube.com/shorts/biDmxXHwliE) |
-| 59.8 | 59,755 | Unclassified | [He Turned Rust Grinding Into A Real Job #shorts](https://youtube.com/shorts/PQvpHOrK3Ss) |
-| 52.8 | 166,912 | Unclassified | [Important Tax Matching Color Art ✈️🍓🦒🧭🎨 #shorts #satisfying #colormixingmagic #art #diy](https://youtube.com/shorts/pgyzMcjRLSI) |
-| 49.1 | 49,121 | The Question | [Why you never see an American flag on ships 🚢 #shorts](https://youtube.com/shorts/rrLNVnIfSsM) |
-| 39.6 | 39,578 | Unclassified | [Sri Lanka 7 day Cost Breakdown 🤍 #shorts #srilanka #budgettravel ](https://youtube.com/shorts/MbLLjYq_NZQ) |
-| 33.8 | 33,765 | Unclassified | [Same Pay. Different Debt. Who Falls First? #shorts #money #debt](https://youtube.com/shorts/ju0YyYbXggc) |
-| 31.2 | 31,158 | The Comparison | [Same Salary, Two Lives: Debt vs Financial Freedom](https://youtube.com/shorts/_wanJR6zJII) |
-| 30.6 | 30,590 | Unclassified | [Will Witt: Take ALL the Billionaires’ Money, Then What? 🤔 #Shorts](https://youtube.com/shorts/T_L7QtVV3vQ) |
-| 28.5 | 28,493 | Unclassified | [She Turned a Fake Injury Into a School Side Hustle… Until She Got Caught #shorts #funny #viralvideo](https://youtube.com/shorts/aXnuIQeO2SQ) |
-| 26.9 | 26,937 | The Question | [How I Coupon All Year for Christmas Gifts / Budget-Friendly Gift Baskets #christmas](https://youtube.com/shorts/cCEHfysyRGA) |
-| 26.7 | 227,303 | The Statistic | [Silky Couldn't Believe Arky Was $100,000 in DEBT😨😳](https://youtube.com/shorts/jYff5NJ4D6E) |
-| 21.9 | 87,668 | The Impossible Claim | [Never Live On One Income #Shorts](https://youtube.com/shorts/7eEL-2YxGz8) |
+| 175.3 | 175,261 | Unclassified | [Just another day in the mortgage business! 😂 WHATZ YOUR RATE? #MortgageHumor #Shorts](https://youtube.com/shorts/Ifl4P48rLH4) |
+| 171.5 | 236,658 | Unclassified | [Gautam Adani's Wealth Habit🔥🤑 #billionaire #money #shorts](https://youtube.com/shorts/IoNDKabhCcY) |
+| 105.5 | 514,616 | The Comparison | [Rented House vs Own House Yedi Better? #finance #shorts #knowledgedonor](https://youtube.com/shorts/i8Wd2vtocA4) |
+| 90.0 | 224,069 | The Question | [How to Start a Business With Little Money #shorts](https://youtube.com/shorts/1YGmbXjg8Kg) |
+| 82.0 | 81,993 | The Question | [When Your Mortgage Lender Verifies Your Funds Before Christmas 😂🎄](https://youtube.com/shorts/k-eXGr7-4w4) |
+| 72.6 | 72,602 | Unclassified | [#business #skills #motivation #shorts how to earn money bussines](https://youtube.com/shorts/Sgg9PZjde9w) |
+| 65.2 | 211,802 | Unclassified | [Elon Musk Wants to Control Everything!](https://youtube.com/shorts/4NAUp5wTP9Y) |
+| 59.8 | 59,817 | Unclassified | [He Turned Rust Grinding Into A Real Job #shorts](https://youtube.com/shorts/PQvpHOrK3Ss) |
+| 55.3 | 297,589 | Unclassified | [Tony Gets Angry After Artie Asks Ralph for a Loan #shorts #soprano](https://youtube.com/shorts/WMdbRrXXfHs) |
+| 50.3 | 292,999 | Unclassified | [Start a business, bring your family to Madinah #Shorts](https://youtube.com/shorts/phin3HRdlAA) |
+| 41.0 | 41,012 | Unclassified | [Taylor Sheridan's Broke Friend Asked For A Loan #taylorsheridan #yellowstone #motivation #shorts](https://youtube.com/shorts/J2P_H3vr1xk) |
+| 39.0 | 38,966 | Unclassified | [#business # #shorts #motivation how to earn money online bussines](https://youtube.com/shorts/NFn_zt2sTdk) |
+| 37.5 | 37,513 | Unclassified | [“Nothing Is Biden's Fault?” 😳 Charlie Kirk On Inflation #Shorts](https://youtube.com/shorts/VMVodddWXHI) |
+| 37.1 | 346,981 | Unclassified | [Daanimma theesesi munaga: edaadiki ₹1 crore+ sales #Shorts](https://youtube.com/shorts/Y9qMKaXIxI4) |
+| 34.6 | 213,444 | The Question | [How One Bamboo Tube Became a Fishing Business #shorts](https://youtube.com/shorts/6XVg7Jjt7Yk) |
 
-Top hashtags: #shorts #sidehustle #youtubeshorts #entrepreneur #smallbusiness #viral #funny #motivation #businessideas #diy #financialfreedom #money #billionaire #fyp #funnymemes
+Top hashtags: #shorts #motivation #youtubeshorts #sidehustle #business #entrepreneur #money #smallbusiness #mindset #businessideas #comedy #entrepreneurship #sales #financialfreedom #funnyvideos
