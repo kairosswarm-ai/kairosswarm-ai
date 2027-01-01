@@ -1,23 +1,23 @@
-# Market research (2026-12-31 14:21 UTC)
+# Market research (2027-01-01 14:52 UTC)
 
-Searched: mortgage, student loans, inflation, saving money, business facts
+Searched: insurance, how companies make money, 401k, budgeting, roth ira
 
 | x channel | views | formula | title |
 |---|---|---|---|
-| 1213.1 | 1,213,134 | Unclassified | [Just another day in the mortgage business! 😂 WHATZ YOUR RATE? #MortgageHumor #Shorts](https://youtube.com/shorts/Ifl4P48rLH4) |
-| 436.1 | 436,072 | Unclassified | [🐒 Saving The Fruit Harvest From Hungry Monkeys#money #monkey #shorts #viral #cute](https://youtube.com/shorts/FEHryk43HQQ) |
-| 225.7 | 225,659 | Unclassified | [₹3,000 Ka New Year Offer Aur Gym Wale Ka Raaz](https://youtube.com/shorts/Y8ncLzc70og) |
-| 179.0 | 3,294,130 | The Statistic | [₹80 Ke Momos Se ₹2,40,000 Ki Monthly Sale? 😳 / Momos Business Explained #shorts](https://youtube.com/shorts/8BZMDPt35zo) |
-| 143.0 | 728,118 | The Comparison | [Rented House vs Own House Yedi Better? #finance #shorts #knowledgedonor](https://youtube.com/shorts/i8Wd2vtocA4) |
-| 82.9 | 82,861 | Unclassified | [He Spent Almost Nothing for 10 Years… Then Revealed His Savings! 😱](https://youtube.com/shorts/hSJKd5b8Y4I) |
-| 79.2 | 79,215 | Unclassified | [Buy a House or Stay on Rent?  //     Home Loan EMI or SIP #shorts](https://youtube.com/shorts/RXW7vI6gQmY) |
-| 71.5 | 109,368 | Unclassified | [😂😂 #bank #loan #funny #comedy #roadtrip #shorts #train #toogood #like #share #](https://youtube.com/shorts/GMKOx7yX554) |
-| 68.7 | 227,296 | Unclassified | [Elon Musk Wants to Control Everything!](https://youtube.com/shorts/4NAUp5wTP9Y) |
-| 67.8 | 86,733 | Unclassified | [Taylor Sheridan's Broke Friend Asked For A Loan #taylorsheridan #yellowstone #motivation #shorts](https://youtube.com/shorts/J2P_H3vr1xk) |
-| 67.8 | 3,658,798 | The Statistic | [Bina sabzi beche ₹90,000 mahina? 😳 #shorts #business #kisan #solar](https://youtube.com/shorts/IfGQkso3528) |
-| 65.0 | 367,089 | Unclassified | [Tony Gets Angry After Artie Asks Ralph for a Loan #shorts #soprano](https://youtube.com/shorts/WMdbRrXXfHs) |
-| 62.6 | 172,716 | Unclassified | [Save every Rupee#shorts #youtubeshorts #telugu #villagelife #teluguvillage](https://youtube.com/shorts/Y1znT7AvXeE) |
-| 57.3 | 102,495 | The Statistic | [He Saved $800,000, But Spent It All Before His Death! 😱 #shorts](https://youtube.com/shorts/CHIWeVdyDdU) |
-| 41.5 | 300,379 | The Question | [How China Turned Orange Peels Into a Billion-Dollar Business!](https://youtube.com/shorts/Xxxngu3zVHM) |
+| 258.1 | 433,632 | Unclassified | [Ayodhya 2 Day Budget Itinerary Under ₹2,500 / Ram Mandir Darshan & Stay Guide #shorts #ayodhya](https://youtube.com/shorts/DuvgW0qfQ_k) |
+| 233.6 | 233,568 | Unclassified | [Jeremy Lin's mom emptied her 401(k) so he could chase the NBA #shorts #nba](https://youtube.com/shorts/hI7MJpd6OHM) |
+| 116.5 | 116,504 | Unclassified | [#business #skills #motivation #shorts how to earn money bussines](https://youtube.com/shorts/Sgg9PZjde9w) |
+| 86.3 | 86,260 | Unclassified | [My Insurance Laughed at Me. Big Mistake.](https://youtube.com/shorts/5cOpSyc2j04) |
+| 66.9 | 66,933 | Unclassified | [#business # #shorts #motivation how to earn money online bussines](https://youtube.com/shorts/NFn_zt2sTdk) |
+| 44.4 | 44,404 | Unclassified | [Commonwealth Games 2010 v/s 2030 🥶 #shorts](https://youtube.com/shorts/cf-G1NYS1Mk) |
+| 41.4 | 41,382 | Unclassified | [He Turned a Tiny Piece of Land Into a Money-Making Business! 🤯💰 #Shorts](https://youtube.com/shorts/VXent-3_n44) |
+| 36.9 | 36,875 | The Question | [Why Billionaires Own Nothing On Paper (And How To Protect Yourself) #shorts](https://youtube.com/shorts/UluqnLbXkj4) |
+| 29.4 | 29,443 | Unclassified | [Her Roth question turned into a $4 million surprise on The Ramsey Show](https://youtube.com/shorts/j2_xN-_eEto) |
+| 15.2 | 52,281 | The List | [6 Budget-Friendly Foods for Your Weekly Menu / Healthier #Shorts](https://youtube.com/shorts/EdCUgQw4PgY) |
+| 7.0 | 42,951 | Unclassified | [This CEO Did the Impossible… #business #motivation #sales #entrepreneur #money #shorts](https://youtube.com/shorts/oUIZu4okSas) |
+| 5.7 | 34,494 | Unclassified | [His Mom Thought His Success Was Illegal. #business #motivation #sales #shorts #entrepreneur](https://youtube.com/shorts/5__jKEf5sc8) |
+| 5.1 | 184,081 | The Statistic | [He Build 20,000 Crore Company #business #viral #youtubeshorts #shorts #money](https://youtube.com/shorts/x9ihMYAK6JI) |
+| 2.8 | 31,129 | Unclassified | [Dad Called Mom's Insurance a Waste for 30 Years… 🥹💐](https://youtube.com/shorts/k-13Gv7EoZ4) |
+| 2.2 | 28,425 | Unclassified | [US Farmer Turned Chicken Farming into a Money-Making Business Idea / #shorts #farming](https://youtube.com/shorts/liuGYfuGjfc) |
 
-Top hashtags: #shorts #inflation #comedy #funny #motivation #money #viralshorts #bank #yellowstone #taylorsheridan #funnyvideos #skit #momlife #harrypotter #moneysaving
+Top hashtags: #shorts #business #motivation #money #youtubeshorts #sales #entrepreneur #hardwork #success #entrepreneurship #insurancedenial #aaronthesocialworker #bugatti #funnyshorts #viral
